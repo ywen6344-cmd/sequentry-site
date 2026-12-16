@@ -6,6 +6,7 @@
    首页 feed 的 icard 走 onclick=location.href 的站内跳转，由落地页 pageview 记录，
    不在此重复埋点。 */
 (function () {
+  if (!['www.sequentry.com','sequentry.com'].includes(location.hostname)) return;
   function track(name, data) {
     try {
       if (window.umami && typeof window.umami.track === 'function') {
@@ -32,6 +33,11 @@
   function onClick(e) {
     var t = e.target;
     if (!t || !t.closest) return;
+    const inquiry=t.closest('[data-inquiry]');
+    if(inquiry){track('open_inquiry',{dest:inquiry.dataset.inquiry, label:inquiry.dataset.stage||'general'});return;}
+    if(t.closest('[data-dialog="sq-sample"]')){track('view_checkup');return;}
+    if(t.closest('#sq-copy')){track('copy_draft_click');return;}
+    if(t.closest('#sq-send')){track('open_mail_client');return;}
     var a = t.closest('a[href]');
     if (!a) return;
     var href = a.getAttribute('href') || '';
@@ -47,6 +53,7 @@
       track('view_report', { dest: destOf(href), label: labelOf(a) });
       return;
     }
+    if (/^\/cases(\/|$)/.test(href)) { track('view_case', { dest: destOf(href) });return; }
     // ③ 看案例 / 信号（/briefs/ 下，站内，补来源归因）
     if (/^\/briefs(\/|$)/.test(href)) {
       track('view_briefs', { dest: destOf(href), label: labelOf(a) });
@@ -54,6 +61,7 @@
     }
   }
 
+  document.addEventListener('submit',e=>{if(e.target.id==='sq-intake' && e.target.elements.product.value.trim()) track('create_mail_draft');},true);
   document.addEventListener('click', onClick, true);
   document.addEventListener('auxclick', onClick, true);
 })();

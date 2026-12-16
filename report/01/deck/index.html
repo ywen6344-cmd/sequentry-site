@@ -6,32 +6,32 @@
   <title>AI不是一个工具，而是一种新的工作方式｜跨境电商分享</title>
   <style>
     :root{
-      --ink:#0b0d0f;
-      --ink-2:#111519;
-      --paper:#f3efe5;
-      --paper-2:#e9e3d5;
-      --muted:#a8adaf;
-      --muted-dark:#5d6468;
+      --ink:#0A2133;
+      --ink-2:#112D43;
+      --paper:#F5F3EC;
+      --paper-2:#EFECE3;
+      --muted:#A9BAC6;
+      --muted-dark:#475A69;
       --line:rgba(255,255,255,.13);
       --line-dark:rgba(11,13,15,.15);
-      --lime:#d8ff4f;
-      --orange:#ff6b45;
-      --blue:#7dd3fc;
-      --purple:#c4a7ff;
-      --green:#5ee6a8;
+      --lime:#7EA3FF;
+      --orange:#E8AD5A;
+      --blue:#7EA3FF;
+      --purple:#A9BAC6;
+      --green:#4BC6B8;
       --shadow:0 24px 80px rgba(0,0,0,.35);
       --font:"Microsoft YaHei","PingFang SC","Noto Sans SC",Arial,sans-serif;
       --mono:"Cascadia Mono","SFMono-Regular",Consolas,monospace;
     }
     *{box-sizing:border-box}
-    html,body{width:100%;height:100%;margin:0;overflow:hidden;background:#050607;color:var(--paper);font-family:var(--font)}
+    html,body{width:100%;height:100%;margin:0;overflow:hidden;background:#071928;color:var(--paper);font-family:var(--font)}
     button{font:inherit}
     #viewport{position:fixed;inset:0;display:grid;place-items:center;background:
-      radial-gradient(circle at 20% 10%,rgba(216,255,79,.08),transparent 28%),
-      radial-gradient(circle at 85% 85%,rgba(125,211,252,.06),transparent 25%),#050607}
+      radial-gradient(circle at 20% 10%,rgba(126,163,255,.08),transparent 28%),
+      radial-gradient(circle at 85% 85%,rgba(125,211,252,.06),transparent 25%),#071928}
     #stage{position:absolute;width:1600px;height:900px;transform-origin:center center;background:var(--ink);box-shadow:var(--shadow);overflow:hidden;border:1px solid rgba(255,255,255,.06)}
     .slide{--accent:var(--lime);position:absolute;inset:0;display:grid;grid-template-rows:78px 1fr 48px;padding:0 72px;opacity:0;pointer-events:none;transform:translateX(54px);transition:opacity .32s ease,transform .42s cubic-bezier(.2,.8,.2,1);overflow:hidden;background:
-      radial-gradient(circle at 82% 5%,rgba(216,255,79,.055),transparent 24%),
+      radial-gradient(circle at 82% 5%,rgba(126,163,255,.055),transparent 24%),
       radial-gradient(circle at 4% 92%,rgba(125,211,252,.04),transparent 22%),var(--ink)}
     #stage>.slide:nth-of-type(n+4):nth-of-type(-n+7){--accent:var(--blue)}
     #stage>.slide:nth-of-type(n+8):nth-of-type(-n+13){--accent:var(--purple)}
@@ -102,7 +102,7 @@
     .cover-side{height:600px;display:grid;grid-template-rows:1fr auto;gap:20px}
     .cover-orbit{position:relative;border:1px solid var(--line);border-radius:50%;width:520px;height:520px;margin:auto}
     .cover-orbit::before,.cover-orbit::after{content:"";position:absolute;border:1px solid var(--line);border-radius:50%;inset:70px}
-    .cover-orbit::after{inset:145px;background:var(--lime);border:none;box-shadow:0 0 80px rgba(216,255,79,.2)}
+    .cover-orbit::after{inset:145px;background:var(--lime);border:none;box-shadow:0 0 80px rgba(126,163,255,.2)}
     .orbit-label{position:absolute;background:var(--ink);border:1px solid var(--line);padding:10px 14px;border-radius:999px;font:800 13px var(--mono);z-index:2}
     .orbit-label.one{top:37px;left:208px}.orbit-label.two{top:226px;right:-28px}.orbit-label.three{bottom:38px;left:192px}.orbit-label.four{top:228px;left:-30px}
     .orbit-core{position:absolute;inset:184px;display:grid;place-items:center;text-align:center;color:var(--ink);z-index:3;font-weight:950;font-size:24px;line-height:1.12}
@@ -136,14 +136,14 @@
     .recommend b{display:block;font-size:17px;margin-bottom:6px}
     .matrix{display:grid;grid-template-columns:170px repeat(3,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line);margin-top:28px}
     .matrix>*{padding:17px 18px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);font-size:14px;line-height:1.42}
-    .matrix .head{font-weight:900;color:var(--lime);background:rgba(216,255,79,.05)}
+    .matrix .head{font-weight:900;color:var(--lime);background:rgba(126,163,255,.05)}
     .matrix .rowhead{font-weight:900;color:#fff}
     .os-loop{position:relative;width:690px;height:600px;margin:auto}
     .os-core{position:absolute;inset:188px;display:grid;place-items:center;text-align:center;background:var(--lime);color:var(--ink);border-radius:50%;font-size:28px;line-height:1.15;font-weight:950}
     .os-node{position:absolute;width:176px;height:98px;border:1px solid var(--line);background:var(--ink-2);border-radius:8px;padding:16px}
     .os-node b{display:block;font-size:18px;margin-bottom:6px}.os-node span{font-size:12px;color:var(--muted);line-height:1.35}
     .os-node.n1{top:0;left:257px}.os-node.n2{top:118px;right:0}.os-node.n3{bottom:108px;right:0}.os-node.n4{bottom:0;left:257px}.os-node.n5{bottom:108px;left:0}.os-node.n6{top:118px;left:0}
-    .os-ring{position:absolute;inset:80px;border:2px dashed rgba(216,255,79,.4);border-radius:50%}
+    .os-ring{position:absolute;inset:80px;border:2px dashed rgba(126,163,255,.4);border-radius:50%}
     .evidence-grid{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(2,1fr);gap:16px;height:600px}
     .e-card{padding:20px;border:1px solid var(--line);display:grid;grid-template-rows:auto auto 1fr auto;gap:10px;border-radius:6px;background:rgba(255,255,255,.025)}
     .e-card .tag{font:800 11px var(--mono);letter-spacing:.08em;color:var(--lime)}
@@ -164,7 +164,7 @@
     .factory-node{position:relative;border:1px solid var(--line);border-radius:10px;padding:17px;min-height:184px;background:linear-gradient(150deg,rgba(255,255,255,.055),rgba(255,255,255,.015))}
     .factory-node:not(:last-child)::after{content:"→";position:absolute;right:-20px;top:77px;z-index:3;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--ink);color:var(--lime);font-size:18px}
     .factory-node .node-top{display:flex;align-items:center;justify-content:space-between}.factory-node .node-no{font:900 11px var(--mono);color:var(--lime)}
-    .factory-node .node-icon{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:rgba(216,255,79,.1);color:var(--lime);font-weight:950}
+    .factory-node .node-icon{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:rgba(126,163,255,.1);color:var(--lime);font-weight:950}
     .factory-node h3{margin:24px 0 8px;font-size:18px}.factory-node p{font-size:12px;line-height:1.4;color:var(--muted)}.factory-node .node-out{position:absolute;left:17px;bottom:15px;font:800 11px var(--mono);color:var(--blue)}
     .factory-role{display:grid;grid-template-columns:330px 1fr;gap:22px;align-items:center;padding:15px 20px;border-radius:10px;background:var(--lime);color:var(--ink)}
     .factory-role h3{font-size:25px}.factory-role .role-actions{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.role-action{border-left:1px solid rgba(11,13,15,.24);padding-left:14px}.role-action b{font-size:14px}.role-action p{font-size:11px;line-height:1.35;margin-top:4px;color:#30370f}
@@ -214,7 +214,7 @@
     .compliance-map{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:22px 0}
     .reg{padding:14px;border:1px solid var(--line);border-radius:5px;min-height:95px}.reg b{font:900 16px var(--mono);color:var(--lime)}.reg p{font-size:11px;line-height:1.35;color:var(--muted);margin-top:7px}
     .automation-line{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:18px}
-    .auto{background:rgba(216,255,79,.08);border-top:3px solid var(--lime);padding:15px}.auto b{display:block;margin-bottom:7px}.auto span{font-size:12px;color:var(--muted)}
+    .auto{background:rgba(126,163,255,.08);border-top:3px solid var(--lime);padding:15px}.auto b{display:block;margin-bottom:7px}.auto span{font-size:12px;color:var(--muted)}
     .tool-table{display:grid;grid-template-columns:160px 250px 1fr 230px;border:1px solid var(--line);margin-top:22px}
     .tool-table>*{padding:11px 14px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);font-size:12px;line-height:1.35}
     .tool-table>*:nth-child(4n){border-right:0}.tool-table>*:nth-last-child(-n+4){border-bottom:0}
@@ -286,6 +286,7 @@
     }
   </style>
   <!-- sq-analytics --><script defer src="https://cloud.umami.is/script.js" data-website-id="848b3b16-5345-41f3-84cf-612de3e75197"></script><script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","xa9yl3ejba");</script><script defer src="../../../analytics-events.js"></script><!-- /sq-analytics -->
+<link rel="icon" href="/favicon.svg"><link rel="stylesheet" href="/assets/sq/fonts.css"><link rel="stylesheet" href="/assets/brand/tokens/brand-tokens.css">
 </head>
 <body>
 <div id="viewport">
@@ -533,7 +534,7 @@
           <div class="agent-card"><div class="glyph">A4</div><div><h3>广告 Agent</h3><p class="small muted">自动出价 · 素材测试 · 异常监控</p></div></div>
           <div class="agent-card"><div class="glyph">A5</div><div><h3>合规 Agent</h3><p class="small muted">VAT / EPR / CE · 文件生成</p></div></div>
           <div class="agent-card"><div class="glyph">A6</div><div><h3>供应链 Agent</h3><p class="small muted">预测 · 补货 · 物流路径</p></div></div>
-          <div class="card" style="grid-column:1/-1;background:rgba(216,255,79,.08);border-color:rgba(216,255,79,.4)"><h3>管理方式也必须升级</h3><div class="grid-4" style="margin-top:14px"><div class="small"><b>目标</b><br><span class="muted">何为完成</span></div><div class="small"><b>权限</b><br><span class="muted">能做什么</span></div><div class="small"><b>升级</b><br><span class="muted">何时找人</span></div><div class="small"><b>审计</b><br><span class="muted">留下证据</span></div></div></div>
+          <div class="card" style="grid-column:1/-1;background:rgba(126,163,255,.08);border-color:rgba(126,163,255,.4)"><h3>管理方式也必须升级</h3><div class="grid-4" style="margin-top:14px"><div class="small"><b>目标</b><br><span class="muted">何为完成</span></div><div class="small"><b>权限</b><br><span class="muted">能做什么</span></div><div class="small"><b>升级</b><br><span class="muted">何时找人</span></div><div class="small"><b>审计</b><br><span class="muted">留下证据</span></div></div></div>
         </div>
       </div>
       <footer class="footer"><span>报告 §4.3.2：超级个体工具栈</span><span class="page-no">11 / 19</span></footer>
@@ -802,5 +803,5 @@
   fit(); show(index, false);
 })();
 </script>
-</body>
+<a href="/report/01/" style="position:fixed;top:10px;left:12px;z-index:1000;color:#F5F3EC;background:#0A2133;padding:6px 11px;font:13px sans-serif;text-decoration:none">← 返回报告</a></body>
 </html>

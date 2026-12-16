@@ -1,16 +1,16 @@
 # -*- coding: utf-8 -*-
 """
-build_layout.py — 序引站内页共用「头尾」注入器（单一真源）
+build_layout.py — 序引全站共用「头尾」注入器（单一真源）
 
 做什么：
-  1. 把 _partials/header.html（深海大导航 + 搜索下拉 + 手机抽屉）注入每个注册页面，整体替换原 <header>...</header>。
+  1. 把 _partials/header.html（统一导航、研究菜单与手机入口）注入每个注册页面，整体替换原 <header>...</header>。
   2. 把 _partials/footer.html 注入每个注册页面，整体替换原 <footer>...</footer>。
   3. 在 <head> 末尾引入 2026 共用字体、样式与脚本（assets/sq/），放在页面内联 <style> 之后，保证新样式生效。
   4. 注入分析脚本（Umami + Clarity + 事件层）；清理旧版的 site.css、Pagefind 样式、搜索弹窗和 CF beacon。
 
 注意：
-  - 首页 index.html 为 2026 改版独立页面（自带页眉、页脚、样式与分析脚本），不参与注入。
-  - 站内搜索在页眉下拉里按需加载 Pagefind（/pagefind/），不再在 <head> 预先引入样式。
+  - 首页和内页共用头尾，页面专属样式由各自的 HTML 载入。
+  - 站内搜索在搜索对话框中按需加载 Pagefind（/pagefind/），不再在 <head> 预先引入样式。
 
 特点：纯静态产物、幂等（可反复运行）、零第三方依赖。
 用法：  python build_layout.py          # 应用
@@ -24,6 +24,7 @@ ROOT = Path(__file__).resolve().parent
 PARTIALS = ROOT / "_partials"
 
 PAGES = [
+    "index.html",
     "about/index.html",
     "report/index.html",
     "report/01/index.html",
@@ -44,7 +45,7 @@ HEADER_RE = re.compile(r"<header\b.*?</header>", re.S | re.I)
 FOOTER_RE = re.compile(r"<footer\b.*?</footer>", re.S | re.I)
 # 清理早期版本遗留的游离标识注释
 ORPHAN_MARKER_RE = re.compile(r"<!--[^>]*build_layout\.py[^>]*-->\s*", re.S)
-# 旧版：共用 site.css、Pagefind 样式、搜索弹窗（新版搜索在页眉下拉里）
+# 旧版：共用 site.css、Pagefind 样式、搜索弹窗（新版搜索在搜索对话框中）
 OLD_SITE_CSS_RE = re.compile(r'[ \t]*<link[^>]*href="[^"]*assets/site\.css"[^>]*>[ \t]*\n?')
 OLD_PAGEFIND_CSS_RE = re.compile(r'[ \t]*<link[^>]*href="/pagefind/pagefind-ui\.css"[^>]*>[ \t]*\n?')
 OLD_SEARCH_MODAL_RE = re.compile(r"[ \t]*<!-- sq-search -->.*?<!-- /sq-search -->[ \t]*\n?", re.S)
@@ -53,8 +54,10 @@ OLD_SEARCH_MODAL_RE = re.compile(r"[ \t]*<!-- sq-search -->.*?<!-- /sq-search --
 ASSETS_RE = re.compile(r"[ \t]*<!-- sq-2026 -->.*?<!-- /sq-2026 -->[ \t]*\n?", re.S)
 ASSETS_BLOCK = (
     '<!-- sq-2026 -->'
+    '<link rel="stylesheet" href="{{REL}}assets/brand/tokens/brand-tokens.css">'
+    '<link rel="stylesheet" href="{{REL}}assets/fonts.css">'
     '<link rel="stylesheet" href="{{REL}}assets/sq/fonts.css">'
-    '<link rel="stylesheet" href="{{REL}}assets/sq/site.css">'
+    '<link rel="stylesheet" href="{{REL}}assets/sq/common.css">'
     '<script defer src="{{REL}}assets/sq/site.js"></script>'
     '<!-- /sq-2026 -->'
 )

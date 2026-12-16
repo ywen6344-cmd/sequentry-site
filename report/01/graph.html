@@ -22,26 +22,26 @@
 <link href="../../assets/fonts.css" rel="stylesheet">
 <style>
   :root{
-    --ink:#0c1116;
-    --ink2:#10171f;
-    --panel:#141d27;
-    --panel2:#18222e;
-    --line:#283340;
+    --ink:#0A2133;
+    --ink2:#112D43;
+    --panel:#112D43;
+    --panel2:#163851;
+    --line:#365166;
     --line-soft:#1f2a36;
-    --cream:#efe7d6;
-    --cream-dim:#c4bcab;
-    --muted:#8794a1;
-    --muted2:#5f6c79;
-    --red:#ef5135;
-    --red-deep:#c63a22;
-    --amber:#f0b34a;
+    --cream:#F5F3EC;
+    --cream-dim:#C3D1DC;
+    --muted:#A9BAC6;
+    --muted2:#A9BAC6;
+    --red:#7EA3FF;
+    --red-deep:#1A4BB8;
+    --amber:#E8AD5A;
     --amber-deep:#cf8d2a;
-    --teal:#36c2ab;
+    --teal:#4BC6B8;
     --teal-deep:#1f9683;
-    --blue:#6f9bd1;
-    --serif:"Noto Serif SC",serif;
+    --blue:#7EA3FF;
+    --serif:"SQ Serif","Noto Serif SC",serif;
     --sans:"Noto Sans SC",sans-serif;
-    --mono:"Spline Sans Mono",monospace;
+    --mono:"JetBrains Mono",monospace;
     --display:"Archivo",sans-serif;
   }
   *{margin:0;padding:0;box-sizing:border-box}
@@ -51,7 +51,7 @@
     color:var(--cream);
     background-color:var(--ink);
     background-image:
-      radial-gradient(900px 600px at 12% -5%, rgba(239,81,53,.10), transparent 60%),
+      radial-gradient(900px 600px at 12% -5%, rgba(126,163,255,.10), transparent 60%),
       radial-gradient(1000px 700px at 95% 8%, rgba(54,194,171,.07), transparent 55%),
       radial-gradient(900px 900px at 50% 120%, rgba(240,179,74,.06), transparent 60%),
       linear-gradient(90deg, rgba(255,255,255,.018) 1px, transparent 1px),
@@ -119,7 +119,7 @@
   .corecard .n{font-family:var(--display);font-weight:900;font-size:46px;line-height:1;color:transparent;-webkit-text-stroke:1.5px var(--red);opacity:.85}
   .corecard .ti{font-family:var(--serif);font-weight:700;font-size:19px;color:var(--cream);margin:10px 0 8px}
   .corecard .ds{font-size:13.5px;color:var(--cream-dim);line-height:1.62}
-  .corecard::after{content:"";position:absolute;right:-30px;bottom:-30px;width:90px;height:90px;border-radius:50%;background:radial-gradient(circle,rgba(239,81,53,.16),transparent 70%)}
+  .corecard::after{content:"";position:absolute;right:-30px;bottom:-30px;width:90px;height:90px;border-radius:50%;background:radial-gradient(circle,rgba(126,163,255,.16),transparent 70%)}
 
   /* ===== generic panels ===== */
   .grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -180,7 +180,7 @@
   .matrix td.str{color:var(--cream-dim)}
   .matrix tr:hover td{background:rgba(255,255,255,.02)}
   .pill{display:inline-block;font-family:var(--mono);font-size:10.5px;padding:1px 8px;border-radius:20px;font-weight:500}
-  .pill.hi{background:rgba(239,81,53,.16);color:#ff8366;border:1px solid rgba(239,81,53,.3)}
+  .pill.hi{background:rgba(126,163,255,.16);color:#7EA3FF;border:1px solid rgba(126,163,255,.3)}
   .pill.mid{background:rgba(240,179,74,.14);color:var(--amber);border:1px solid rgba(240,179,74,.3)}
   .pill.lo{background:rgba(54,194,171,.14);color:var(--teal);border:1px solid rgba(54,194,171,.3)}
 
@@ -250,7 +250,7 @@
   .squeeze .seg.s .lab{color:var(--teal)}
   .squeeze .seg.m .lab{color:var(--red)}
   .squeeze .seg.l .lab{color:var(--blue)}
-  .squeeze .seg.m .danger{font-family:var(--mono);font-size:10px;color:#ff8366;border:1px solid rgba(239,81,53,.4);border-radius:20px;padding:1px 9px;display:inline-block;margin-top:8px}
+  .squeeze .seg.m .danger{font-family:var(--mono);font-size:10px;color:#7EA3FF;border:1px solid rgba(126,163,255,.4);border-radius:20px;padding:1px 9px;display:inline-block;margin-top:8px}
   .arrows-in{position:absolute;top:50%;font-family:var(--display);font-weight:900;font-size:24px;color:var(--red);opacity:.7}
 
   .laws{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
@@ -280,10 +280,10 @@
   .risk .name span{display:block;font-family:var(--sans);font-weight:400;font-size:11.5px;color:var(--muted);margin-top:2px}
   .risk .heat{display:flex;gap:6px;align-items:center}
   .risk .heat .lvl{font-family:var(--mono);font-size:11px;padding:2px 9px;border-radius:6px;font-weight:500}
-  .lv-hi{background:rgba(239,81,53,.18);color:#ff8366}
+  .lv-hi{background:rgba(126,163,255,.18);color:#7EA3FF}
   .lv-mh{background:rgba(240,179,74,.16);color:var(--amber)}
   .lv-md{background:rgba(111,155,209,.16);color:var(--blue)}
-  .lv-xh{background:#ef5135;color:#fff}
+  .lv-xh{background:#7EA3FF;color:#fff}
 
   /* health + kpi */
   .health{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:6px}
@@ -334,11 +334,12 @@
     .squeeze .seg.m{border-left:none;border-right:none;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
   }
 </style>
+<link rel="icon" href="/favicon.svg"><link rel="stylesheet" href="/assets/sq/fonts.css"><link rel="stylesheet" href="/assets/brand/tokens/brand-tokens.css">
 </head>
 <body>
-<div style="background:#0a0e13;border-bottom:1px solid #283340;padding:10px 26px;font-size:12px;font-family:var(--mono), monospace;display:flex;justify-content:space-between;align-items:center;position:relative;z-index:1;">
-  <a href="/report/01/" style="color:#8794a1;text-decoration:none;letter-spacing:.06em;">← 返回报告</a>
-  <span style="color:#5f6c79;letter-spacing:.06em;">序引研究 #01 · 可视化图谱</span>
+<div style="background:#071928;border-bottom:1px solid #365166;padding:10px 26px;font-size:12px;font-family:var(--mono), monospace;display:flex;justify-content:space-between;align-items:center;position:relative;z-index:1;">
+  <a href="/report/01/" style="color:#A9BAC6;text-decoration:none;letter-spacing:.06em;">← 返回报告</a>
+  <span style="color:#A9BAC6;letter-spacing:.06em;">序引研究 #01 · 可视化图谱</span>
 </div>
 <div class="page">
 
