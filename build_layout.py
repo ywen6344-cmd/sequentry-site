@@ -25,7 +25,6 @@ PARTIALS = ROOT / "_partials"
 
 PAGES = [
     "about/index.html",
-    "sources/index.html",
     "report/index.html",
     "report/01/index.html",
     "report/semrush-ai-visibility-2026/index.html",
@@ -39,7 +38,6 @@ PAGES = [
     "cases/comfrt/index.html",
     "cases/shein/index.html",
     "markets/index.html",
-    "nav/index.html",
 ]
 
 HEADER_RE = re.compile(r"<header\b.*?</header>", re.S | re.I)

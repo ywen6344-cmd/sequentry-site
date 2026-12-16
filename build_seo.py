@@ -26,16 +26,19 @@ ROOT = Path(__file__).resolve().parent
 # 静态页面（非 brief）：(路径, lastmod, changefreq, priority)
 # lastmod 取相对稳定的值，避免每次运行都产生无意义 diff。
 STATIC_TAIL = [
-    ("/report/",    "2026-05-27", "monthly", "0.8"),
+    ("/cases/", "2026-09-04", "monthly", "0.9"),
+    ("/cases/shein/", "2026-09-04", "monthly", "0.8"),
+    ("/cases/comfrt/", "2026-07-22", "monthly", "0.8"),
+    ("/cases/wyze/", "2026-07-06", "monthly", "0.8"),
+    ("/report/", "2026-08-05", "monthly", "0.8"),
     ("/report/01/", "2026-05-27", "monthly", "0.8"),
-    ("/markets/",   "2026-07-09", "weekly",  "0.8"),
-    ("/about/",     "2026-06-16", "monthly", "0.5"),
-    ("/sources/",   "2026-06-16", "weekly",  "0.5"),
-    ("/nav/",       "2026-06-16", "weekly",  "0.6"),
+    ("/report/semrush-ai-visibility-2026/", "2026-08-05", "monthly", "0.8"),
+    ("/markets/", "2026-12-16", "weekly", "0.8"),
+    ("/about/", "2026-12-16", "monthly", "0.7"),
 ]
 
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
-BRAND_SUFFIX_RE = re.compile(r"\s*[—–\-]\s*序引效能\s*$")
+BRAND_SUFFIX_RE = re.compile(r"\s*[—–\-]\s*(?:序引延航|序引效能)\s*$")
 
 
 def extract_title(html_text: str) -> str | None:
@@ -77,10 +80,10 @@ def _url_block(loc: str, lastmod: str, freq: str, prio: str) -> str:
 
 
 def build_sitemap(briefs: list[dict]) -> str:
-    newest = briefs[0]["date"] if briefs else "2026-06-16"
+    newest = "2026-12-16"
     blocks = [
         _url_block("/", newest, "weekly", "1.0"),
-        _url_block("/briefs/", newest, "weekly", "0.9"),
+        _url_block("/briefs/", briefs[0]["date"] if briefs else newest, "monthly", "0.7"),
     ]
     for b in briefs:
         blocks.append(_url_block(f"/briefs/{b['date']}/", b["date"], "monthly", "0.7"))

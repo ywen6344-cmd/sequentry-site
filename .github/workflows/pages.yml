@@ -18,7 +18,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Prune internal files before deploy
-        run: rm -rf _backups nav/__pycache__
+        run: rm -rf _backups redesign-2026 demo sequentry-signals visibility _partials .hallmark .agents nav/archive nav/__pycache__ build_*.py atlas-snapshot.png wechat-qr-placeholder.png pagefind.yml
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

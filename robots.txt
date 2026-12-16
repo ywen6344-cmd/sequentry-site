@@ -1,7 +1,13 @@
 User-agent: *
 Allow: /
 
-# 内部备份副本，避免重复内容（同时已在部署流程中剔除）
+# 内部目录与已归档页面，避免重复或半成品被收录
 Disallow: /_backups/
+Disallow: /redesign-2026/
+Disallow: /demo/
+Disallow: /sources/
+Disallow: /nav/
+Disallow: /sequentry-signals/
+Disallow: /visibility/
 
 Sitemap: https://www.sequentry.com/sitemap.xml
