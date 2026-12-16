@@ -1,0 +1,28 @@
+{
+  "version": "4.0",
+  "date": "2026-12-16",
+  "principles": [
+    "动效源于双帆与潮线的几何惯性：潮起—立帆—序列展开",
+    "克制、稳重、有阻尼，禁止弹跳、过冲与高速旋转",
+    "深浅版块切换保持硬切，不做渐变过渡",
+    "所有动效必须支持 prefers-reduced-motion 降级为 150ms 透明度淡入"
+  ],
+  "easing": {
+    "out": "cubic-bezier(0.22, 1, 0.36, 1)",
+    "inOut": "cubic-bezier(0.65, 0, 0.35, 1)"
+  },
+  "durationMs": {
+    "micro": 220,
+    "staggerStep": 55,
+    "logoReveal": 950,
+    "tideBreathLoop": 2400,
+    "atlasRadarPulse": 1900,
+    "reducedFallback": 150
+  },
+  "patterns": {
+    "logoReveal": "S 形潮线划开 -> 上圆与下潮弧带 110ms 微时差合拢 -> 字标 8px 上浮落位",
+    "tideLoading": "下方潮弧沿潮线轻缓呼吸、双帆微幅浮沉，用于 AI 研判与数据加载",
+    "headerHover": "导航锁组轻扫微光 + 英文微扩字距 (+0.02em~0.04em)",
+    "atlasRadar": "海图陶橙圆点 1.9s 单圈细涟漪扩散，直指今日雷达实时信号"
+  }
+}

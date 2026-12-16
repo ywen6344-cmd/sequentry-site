@@ -1,0 +1,115 @@
+{
+  "name": "序引延航 Sequentry（双帆构造圆）& 序引海图 Sequentry Atlas（测深圆徽）",
+  "version": "4.0",
+  "date": "2026-12-16",
+  "unit": "1000 × 1000 网格单位（外圆直径 D = 1000，半径 R = 500）",
+  "sequentryMark": {
+    "master": {
+      "outerCircle": {
+        "center": [
+          500,
+          500
+        ],
+        "radius": 500
+      },
+      "mainSailArc": {
+        "center": [
+          1098.384702,
+          968.52463
+        ],
+        "radius": 1000
+      },
+      "secondarySailArc": {
+        "center": [
+          1177.920494,
+          149.637391
+        ],
+        "radius": 550
+      },
+      "spineSlope": "dx / (-dy) = 0.23（约 12.95° 平行双斜边）",
+      "tideCircles": {
+        "C": {
+          "center": [
+            160,
+            400
+          ],
+          "rTop": 277,
+          "rBottom": 325
+        },
+        "D": {
+          "center": [
+            160,
+            -275
+          ],
+          "rBottom": 1000
+        },
+        "E": {
+          "center": [
+            670,
+            1188.693957
+          ],
+          "rBottom": 550,
+          "rTop": 598,
+          "rSecondaryBase": 638
+        }
+      },
+      "metrics": {
+        "tideWidth": 48,
+        "mastWidth": 40,
+        "secondaryBaseBarWidth": 40
+      },
+      "use": "32px 及以上常规应用；默认纯单色（浅底 #0A2133 / 深底 #F5F3EC）"
+    },
+    "small": {
+      "metrics": {
+        "tideWidth": 78,
+        "mastWidth": 60,
+        "secondaryBaseBarWidth": 60
+      },
+      "use": "16–32px 小尺寸专用（Favicon、极小头像与导航微标）"
+    },
+    "opticalCompensation": "深底反白实心圆盘视觉偏重，网页深色顶栏横排时标志高度建议较浅底微缩 5%"
+  },
+  "atlasMark": {
+    "style": "与双帆同构 R=500 正圆负空间测深圆徽",
+    "structure": "三段深海实体形成两条顺势 S 形等深潮道，中段右侧留出开放海湾置入独立圆形信号点",
+    "signalDot": {
+      "center": [
+        752,
+        492
+      ],
+      "radius": 96,
+      "bayRadius": 192,
+      "clearance": 96
+    },
+    "colors": {
+      "onLight": {
+        "mass": "#0A2133",
+        "dot": "#BD4825"
+      },
+      "onDark": {
+        "mass": "#F5F3EC",
+        "dot": "#FF9D73"
+      }
+    }
+  },
+  "wordmark": {
+    "sequentry": {
+      "chinese": "序引延航（思源宋体 600）",
+      "latin": "Sequentry（Source Serif 4）"
+    },
+    "atlas": {
+      "chinese": "序引海图（思源黑体 600）",
+      "latin": "Sequentry Atlas（Geist 600）"
+    },
+    "lockupFiles": {
+      "horizontal": "assets/logo/svg/sequentry-lockup-horizontal-{light,dark}.svg（3240×1000，已转曲）",
+      "vertical": "assets/logo/svg/sequentry-lockup-vertical-{light,dark}.svg（1000×1517，已转曲）"
+    }
+  },
+  "clearSpace": "四周最小安全区为标志直径的 25%（0.25D）",
+  "minimumSize": {
+    "screen": "主标 32px；小尺寸专用版 16px",
+    "print": "主标 10mm；小尺寸专用版 6mm"
+  }
+}

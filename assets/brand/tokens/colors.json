@@ -1,0 +1,108 @@
+{
+  "version": "4.0",
+  "date": "2026-12-16",
+  "scheme": "01 · 经典深海蓝（三层色彩架构）",
+  "status": "正式定稿：序引延航（双帆构造圆）与序引海图（测深圆徽）共用母底层，信号色区分品牌，业务三色满足 WCAG AA >= 4.6:1",
+  "identity": {
+    "deepSea": {
+      "hex": "#0A2133",
+      "use": "共用深海墨蓝底、浅底主标志与深色版块"
+    },
+    "deepSeaCard": {
+      "hex": "#112D43",
+      "use": "深底上的次级卡片与容器"
+    },
+    "paper": {
+      "hex": "#F5F3EC",
+      "use": "共用暖纸浅底、深底反白标志"
+    },
+    "paperWhite": {
+      "hex": "#FCFBF7",
+      "use": "浅底上的高亮卡片"
+    },
+    "logoInk": {
+      "hex": "#0A2133",
+      "use": "浅底上的双帆与测深主图形"
+    },
+    "moonWhite": {
+      "hex": "#F5F3EC",
+      "use": "深底上的反白图形"
+    },
+    "yanhangBlue": {
+      "hex": "#1A4BB8",
+      "use": "序引延航浅底行动与品牌强调（沉静钴蓝）"
+    },
+    "yanhangBlueDark": {
+      "hex": "#7EA3FF",
+      "use": "序引延航深底行动与品牌强调"
+    },
+    "atlasSignal": {
+      "hex": "#BD4825",
+      "use": "序引海图浅底测深信号点与今日雷达（陶橙）"
+    },
+    "atlasSignalDark": {
+      "hex": "#FF9D73",
+      "use": "序引海图深底测深信号点与今日雷达"
+    },
+    "foil": {
+      "hex": "#B89564",
+      "use": "研究报告、精装书封与高定细线暖箔金（浅底，不作 UI 按钮）"
+    },
+    "foilDark": {
+      "hex": "#DFC092",
+      "use": "深底上的暖箔金烫印与编目线"
+    }
+  },
+  "text": {
+    "onLight": {
+      "primary": "#0E1D2B",
+      "secondary": "#475A69",
+      "muted": "#6C7D8A"
+    },
+    "onDark": {
+      "primary": "#F5F3EC",
+      "secondary": "#A9BAC6",
+      "muted": "#7F95A6"
+    }
+  },
+  "roles": {
+    "team": {
+      "name": "延航蓝 · 团队执行 / 品牌 / 行动",
+      "onLight": "#1A4BB8",
+      "onDark": "#7EA3FF"
+    },
+    "ai": {
+      "name": "海水青 · AI 与 Agent",
+      "onLight": "#0D7A70",
+      "onDark": "#4BC6B8"
+    },
+    "human": {
+      "name": "晨光琥珀 · 人工判断",
+      "onLight": "#945912",
+      "onDark": "#E8AD5A"
+    },
+    "radar": {
+      "name": "陶橙 · 海图今日雷达经营信号",
+      "onLight": "#BD4825",
+      "onDark": "#FF9D73"
+    }
+  },
+  "contrastAudit": {
+    "seqAccentOnPaper": "6.9:1",
+    "roleAiOnPaper": "4.7:1",
+    "roleHumanOnPaper": "5.1:1",
+    "atlasSignalOnPaper": "4.6:1",
+    "seqAccentDarkOnDeep": "6.7:1",
+    "roleAiDarkOnDeep": "7.9:1",
+    "roleHumanDarkOnDeep": "8.3:1",
+    "atlasSignalDarkOnDeep": "8.1:1"
+  },
+  "retired": [
+    "#596579",
+    "#C43B32",
+    "#F5F7FA",
+    "#B5BEC9",
+    "#2859FF",
+    "#51317D"
+  ]
+}

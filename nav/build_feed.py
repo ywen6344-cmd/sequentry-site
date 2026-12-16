@@ -4,9 +4,10 @@
    过期了重跑本脚本即可：  python build_feed.py
 """
 import json
+from pathlib import Path
 
-SRC = r"C:\Users\延航\Desktop\sequentry-跨境资讯平台\feed-collectors-v2\briefing.json"
-OUT = r"C:\Users\延航\Desktop\sequentry-site\nav\feed.js"
+SRC = Path(__file__).resolve().parents[2] / "pipeline" / "briefing.json"
+OUT = Path(__file__).with_name("feed.js")
 N = 3  # 每个模块取几条
 
 # briefing 主题 -> 导航模块 id

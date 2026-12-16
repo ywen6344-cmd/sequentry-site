@@ -1,0 +1,337 @@
+[
+  {
+    "file": "assets/logo/svg/sequentry-sail-mark-primary.svg",
+    "size": "1000 网格",
+    "use": "双帆标志 · 浅底标准版（40 隙）"
+  },
+  {
+    "file": "assets/logo/png/sequentry-sail-mark-primary.png",
+    "size": "1024×1024 透明",
+    "use": "双帆标志 · 浅底标准版（40 隙）（PNG）"
+  },
+  {
+    "file": "assets/logo/svg/sequentry-sail-mark-reverse.svg",
+    "size": "1000 网格",
+    "use": "双帆标志 · 深底反白版（40 隙）"
+  },
+  {
+    "file": "assets/logo/png/sequentry-sail-mark-reverse.png",
+    "size": "1024×1024 透明",
+    "use": "双帆标志 · 深底反白版（40 隙）（PNG）"
+  },
+  {
+    "file": "assets/logo/svg/sequentry-sail-mark-ink.svg",
+    "size": "1000 网格",
+    "use": "双帆标志 · 单色墨蓝"
+  },
+  {
+    "file": "assets/logo/png/sequentry-sail-mark-ink.png",
+    "size": "1024×1024 透明",
+    "use": "双帆标志 · 单色墨蓝（PNG）"
+  },
+  {
+    "file": "assets/logo/svg/sequentry-sail-mark-white.svg",
+    "size": "1000 网格",
+    "use": "双帆标志 · 单色纯白"
+  },
+  {
+    "file": "assets/logo/png/sequentry-sail-mark-white.png",
+    "size": "1024×1024 透明",
+    "use": "双帆标志 · 单色纯白（PNG）"
+  },
+  {
+    "file": "assets/logo/svg/sequentry-sail-mark-small-primary.svg",
+    "size": "1000 网格",
+    "use": "双帆小尺寸标志（16–32px）· 浅底"
+  },
+  {
+    "file": "assets/logo/png/sequentry-sail-mark-small-primary.png",
+    "size": "1024×1024 透明",
+    "use": "双帆小尺寸标志（16–32px）· 浅底（PNG）"
+  },
+  {
+    "file": "assets/logo/svg/sequentry-sail-mark-small-reverse.svg",
+    "size": "1000 网格",
+    "use": "双帆小尺寸标志（16–32px）· 深底"
+  },
+  {
+    "file": "assets/logo/png/sequentry-sail-mark-small-reverse.png",
+    "size": "1024×1024 透明",
+    "use": "双帆小尺寸标志（16–32px）· 深底（PNG）"
+  },
+  {
+    "file": "assets/logo/svg/sequentry-app-icon-dark.svg",
+    "size": "1000 网格",
+    "use": "App 图标 · 深海墨蓝"
+  },
+  {
+    "file": "assets/logo/png/sequentry-app-icon-dark.png",
+    "size": "1024×1024 透明圆角",
+    "use": "App 图标 · 深海墨蓝（产品侧栏、演示文稿、通用图标位）"
+  },
+  {
+    "file": "assets/logo/svg/sequentry-app-icon-light.svg",
+    "size": "1000 网格",
+    "use": "App 图标 · 暖纸底"
+  },
+  {
+    "file": "assets/logo/png/sequentry-app-icon-light.png",
+    "size": "1024×1024 透明圆角",
+    "use": "App 图标 · 暖纸底（产品侧栏、演示文稿、通用图标位）"
+  },
+  {
+    "file": "assets/logo/svg/sequentry-lockup-horizontal-light.svg",
+    "size": "3240×1000 网格",
+    "use": "横排组合 · 浅底（文字已转曲）"
+  },
+  {
+    "file": "assets/logo/png/sequentry-lockup-horizontal-light.png",
+    "size": "2000×617 透明",
+    "use": "横排组合 · 浅底"
+  },
+  {
+    "file": "assets/logo/svg/sequentry-lockup-vertical-light.svg",
+    "size": "1000×1517 网格",
+    "use": "竖排组合 · 浅底（文字已转曲）"
+  },
+  {
+    "file": "assets/logo/png/sequentry-lockup-vertical-light.png",
+    "size": "1200×1820 透明",
+    "use": "竖排组合 · 浅底"
+  },
+  {
+    "file": "assets/logo/svg/sequentry-lockup-horizontal-dark.svg",
+    "size": "3240×1000 网格",
+    "use": "横排组合 · 深底（文字已转曲）"
+  },
+  {
+    "file": "assets/logo/png/sequentry-lockup-horizontal-dark.png",
+    "size": "2000×617 透明",
+    "use": "横排组合 · 深底"
+  },
+  {
+    "file": "assets/logo/svg/sequentry-lockup-vertical-dark.svg",
+    "size": "1000×1517 网格",
+    "use": "竖排组合 · 深底（文字已转曲）"
+  },
+  {
+    "file": "assets/logo/png/sequentry-lockup-vertical-dark.png",
+    "size": "1200×1820 透明",
+    "use": "竖排组合 · 深底"
+  },
+  {
+    "file": "assets/logo/svg/sequentry-atlas-mark-primary.svg",
+    "size": "1000 网格",
+    "use": "序引海图 · 测深圆徽浅底标准版"
+  },
+  {
+    "file": "assets/logo/png/sequentry-atlas-mark-primary.png",
+    "size": "1024×1024 透明",
+    "use": "序引海图 · 测深圆徽浅底标准版（PNG）"
+  },
+  {
+    "file": "assets/logo/svg/sequentry-atlas-mark-reverse.svg",
+    "size": "1000 网格",
+    "use": "序引海图 · 测深圆徽深底反白版"
+  },
+  {
+    "file": "assets/logo/png/sequentry-atlas-mark-reverse.png",
+    "size": "1024×1024 透明",
+    "use": "序引海图 · 测深圆徽深底反白版（PNG）"
+  },
+  {
+    "file": "assets/logo/svg/sequentry-atlas-mark-ink.svg",
+    "size": "1000 网格",
+    "use": "序引海图 · 测深圆徽单色墨蓝"
+  },
+  {
+    "file": "assets/logo/png/sequentry-atlas-mark-ink.png",
+    "size": "1024×1024 透明",
+    "use": "序引海图 · 测深圆徽单色墨蓝（PNG）"
+  },
+  {
+    "file": "assets/logo/svg/sequentry-atlas-mark-white.svg",
+    "size": "1000 网格",
+    "use": "序引海图 · 测深圆徽单色纯白"
+  },
+  {
+    "file": "assets/logo/png/sequentry-atlas-mark-white.png",
+    "size": "1024×1024 透明",
+    "use": "序引海图 · 测深圆徽单色纯白（PNG）"
+  },
+  {
+    "file": "assets/logo/svg/sequentry-atlas-app-icon-dark.svg",
+    "size": "1000 网格",
+    "use": "序引海图 App 图标 · 深海墨蓝"
+  },
+  {
+    "file": "assets/logo/png/sequentry-atlas-app-icon-dark.png",
+    "size": "1024×1024 透明圆角",
+    "use": "序引海图 App 图标 · 深海墨蓝"
+  },
+  {
+    "file": "assets/logo/svg/sequentry-atlas-app-icon-light.svg",
+    "size": "1000 网格",
+    "use": "序引海图 App 图标 · 暖纸底"
+  },
+  {
+    "file": "assets/logo/png/sequentry-atlas-app-icon-light.png",
+    "size": "1024×1024 透明圆角",
+    "use": "序引海图 App 图标 · 暖纸底"
+  },
+  {
+    "file": "assets/icons/favicon.svg",
+    "size": "矢量",
+    "use": "序引延航网站图标首选；随系统深浅色切换"
+  },
+  {
+    "file": "assets/icons/favicon-16.png",
+    "size": "16×16",
+    "use": "序引延航网站图标 PNG"
+  },
+  {
+    "file": "assets/icons/favicon-32.png",
+    "size": "32×32",
+    "use": "序引延航网站图标 PNG"
+  },
+  {
+    "file": "assets/icons/favicon-48.png",
+    "size": "48×48",
+    "use": "序引延航网站图标 PNG"
+  },
+  {
+    "file": "assets/icons/favicon.ico",
+    "size": "16/32/48",
+    "use": "序引延航多尺寸 ICO"
+  },
+  {
+    "file": "assets/icons/apple-touch-icon.png",
+    "size": "180×180 不透明",
+    "use": "iOS 主屏幕图标（系统自动加圆角）"
+  },
+  {
+    "file": "assets/icons/icon-192.png",
+    "size": "192×192 透明圆角",
+    "use": "序引延航 PWA 清单图标"
+  },
+  {
+    "file": "assets/icons/icon-512.png",
+    "size": "512×512 透明圆角",
+    "use": "序引延航 PWA 清单图标"
+  },
+  {
+    "file": "assets/icons/icon-maskable-512.png",
+    "size": "512×512 不透明",
+    "use": "安卓自适应图标（中心 80% 安全区）"
+  },
+  {
+    "file": "assets/icons/favicon-atlas.svg",
+    "size": "矢量",
+    "use": "序引海图网站图标首选；随系统深浅色切换"
+  },
+  {
+    "file": "assets/icons/atlas-favicon-16.png",
+    "size": "16×16",
+    "use": "序引海图网站图标 PNG"
+  },
+  {
+    "file": "assets/icons/atlas-favicon-32.png",
+    "size": "32×32",
+    "use": "序引海图网站图标 PNG"
+  },
+  {
+    "file": "assets/icons/atlas-favicon-48.png",
+    "size": "48×48",
+    "use": "序引海图网站图标 PNG"
+  },
+  {
+    "file": "assets/icons/atlas-favicon.ico",
+    "size": "16/32/48",
+    "use": "序引海图多尺寸 ICO"
+  },
+  {
+    "file": "assets/icons/atlas-apple-touch-icon.png",
+    "size": "180×180 不透明",
+    "use": "序引海图 iOS 主屏幕图标"
+  },
+  {
+    "file": "assets/icons/atlas-icon-192.png",
+    "size": "192×192 透明圆角",
+    "use": "序引海图 PWA 图标"
+  },
+  {
+    "file": "assets/icons/atlas-icon-512.png",
+    "size": "512×512 透明圆角",
+    "use": "序引海图 PWA 图标"
+  },
+  {
+    "file": "assets/avatar/sequentry-avatar-deep-small.svg",
+    "size": "1000 网格",
+    "use": "序引延航头像 · 深海 · 小尺寸加强双帆（推荐）（母版）"
+  },
+  {
+    "file": "assets/avatar/sequentry-avatar-deep-small.png",
+    "size": "1080×1080 不透明",
+    "use": "序引延航头像 · 深海 · 小尺寸加强双帆（推荐）（微信公众号 / 视频号 / 小红书 / 领英）"
+  },
+  {
+    "file": "assets/avatar/sequentry-avatar-deep-full.svg",
+    "size": "1000 网格",
+    "use": "序引延航头像 · 深海 · 主标双帆（母版）"
+  },
+  {
+    "file": "assets/avatar/sequentry-avatar-deep-full.png",
+    "size": "1080×1080 不透明",
+    "use": "序引延航头像 · 深海 · 主标双帆（微信公众号 / 视频号 / 小红书 / 领英）"
+  },
+  {
+    "file": "assets/avatar/sequentry-avatar-paper-small.svg",
+    "size": "1000 网格",
+    "use": "序引延航头像 · 暖纸 · 小尺寸加强双帆（母版）"
+  },
+  {
+    "file": "assets/avatar/sequentry-avatar-paper-small.png",
+    "size": "1080×1080 不透明",
+    "use": "序引延航头像 · 暖纸 · 小尺寸加强双帆（微信公众号 / 视频号 / 小红书 / 领英）"
+  },
+  {
+    "file": "assets/avatar/sequentry-atlas-avatar-deep.svg",
+    "size": "1000 网格",
+    "use": "序引海图头像 · 深海 · 测深圆徽（推荐）（母版）"
+  },
+  {
+    "file": "assets/avatar/sequentry-atlas-avatar-deep.png",
+    "size": "1080×1080 不透明",
+    "use": "序引海图头像 · 深海 · 测深圆徽（推荐）（微信公众号 / 视频号 / 小红书 / 领英）"
+  },
+  {
+    "file": "assets/avatar/sequentry-atlas-avatar-paper.svg",
+    "size": "1000 网格",
+    "use": "序引海图头像 · 暖纸 · 测深圆徽（母版）"
+  },
+  {
+    "file": "assets/avatar/sequentry-atlas-avatar-paper.png",
+    "size": "1080×1080 不透明",
+    "use": "序引海图头像 · 暖纸 · 测深圆徽（微信公众号 / 视频号 / 小红书 / 领英）"
+  },
+  {
+    "file": "assets/tokens/colors.json",
+    "size": "JSON",
+    "use": "v4.0 经典深海蓝三层色板与对比度审计"
+  },
+  {
+    "file": "assets/tokens/motion.json",
+    "size": "JSON",
+    "use": "v4.0 品牌动效参数与降级规范"
+  },
+  {
+    "file": "assets/tokens/brand-tokens.css",
+    "size": "CSS",
+    "use": "v4.0 色彩、字体与动效 CSS 变量表"
+  },
+  {
+    "file": "assets/logo/logo-spec.json",
+    "size": "JSON",
+    "use": "v4.0 双帆与测深圆徽几何及锁组参数规范"
+  }
+]

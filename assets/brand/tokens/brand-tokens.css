@@ -1,0 +1,64 @@
+/* Sequentry & Sequentry Atlas Brand Tokens v4.0 (2026-12-16) */
+:root {
+  /* 1. 共用母底层 */
+  --sq-deep: #0A2133;
+  --sq-deep-card: #112D43;
+  --sq-paper: #F5F3EC;
+  --sq-paper-white: #FCFBF7;
+  --sq-ink: #0E1D2B;
+  --sq-ink-sub: #475A69;
+  --sq-ink-muted: #6C7D8A;
+  --sq-deep-ink: #F5F3EC;
+  --sq-deep-sub: #A9BAC6;
+  --sq-deep-muted: #7F95A6;
+  --sq-foil: #B89564;
+  --sq-foil-dark: #DFC092;
+
+  /* 2. 品牌信号层 */
+  --sq-accent: #1A4BB8;
+  --sq-accent-dark: #7EA3FF;
+  --sq-atlas-signal: #BD4825;
+  --sq-atlas-signal-dark: #FF9D73;
+
+  /* 3. 业务语义三色（WCAG AA >= 4.6:1） */
+  --sq-role-team: #1A4BB8;
+  --sq-role-team-dark: #7EA3FF;
+  --sq-role-ai: #0D7A70;
+  --sq-role-ai-dark: #4BC6B8;
+  --sq-role-human: #945912;
+  --sq-role-human-dark: #E8AD5A;
+
+  /* 4. 字体分层 */
+  --sq-font-serif: "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", serif;
+  --sq-font-latin-serif: "Source Serif 4", Georgia, serif;
+  --sq-font-sans: "Noto Sans SC", "PingFang SC", "Microsoft YaHei UI", system-ui, sans-serif;
+  --sq-font-latin-sans: "Geist", "Inter", "Segoe UI", system-ui, sans-serif;
+  --sq-font-mono: "Geist Mono", "JetBrains Mono", Consolas, monospace;
+
+  /* 5. 动效规范 */
+  --sq-ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --sq-dur-micro: 220ms;
+  --sq-dur-stagger: 55ms;
+  --sq-dur-reveal: 950ms;
+  --sq-dur-tide: 2400ms;
+  --sq-dur-radar: 1900ms;
+}
+
+@keyframes sq-tide-float {
+  0%, 100% { transform: translate(0, 0); opacity: 1; }
+  50% { transform: translate(6px, -6px); opacity: 0.78; }
+}
+@keyframes sq-radar-ping {
+  0% { transform: scale(1); opacity: 0.75; }
+  100% { transform: scale(2.6); opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --sq-dur-micro: 150ms;
+    --sq-dur-reveal: 150ms;
+  }
+  .sq-anim-tide, .sq-anim-radar {
+    animation: none !important;
+  }
+}

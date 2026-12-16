@@ -1,85 +1,73 @@
 // 近期动态快照 —— build_feed.py 从 feeds 项目 briefing.json 生成；过期重跑该脚本即可。
 window.NAV_FEED = {
- "updated": "2026-06-10",
+ "updated": "2026-12-16",
  "by_cat": {
   "platform-channel": [
    {
-    "t": "PayPal与Hey Savi推出英国首个代理商务平台",
-    "s": "Finextra 金融科技",
-    "u": "https://www.finextra.com/newsarticle/47887/hey-savi-and-paypal-launch-agentic-commerce-platform-with-in-app-checkout?utm_medium=rssfinextra&utm_source=finextrafeed",
-    "d": "2026-06-10"
+    "t": "Shopify IDs no longer imply order",
+    "s": "Shopify Developer Changelog",
+    "u": "https://shopify.dev/changelog/shopify-ids-are-opaque-strings-and-will-no-longer-imply-order",
+    "d": "2026-12-15"
    },
    {
-    "t": "Klarna在美国推出储蓄账户",
-    "s": "Finextra 金融科技",
-    "u": "https://www.finextra.com/pressarticle/110085/klarna-launches-savings-account-in-us?utm_medium=rssfinextra&utm_source=finextrafeed",
-    "d": "2026-06-09"
+    "t": "New customerPaymentMethodRemoteBillingAddressUpdate mutation corrects the billing address on a remote payment method",
+    "s": "Shopify Developer Changelog",
+    "u": "https://shopify.dev/changelog/new-customerpaymentmethodremotebillingaddressupdate-mutation-corrects-the-billing-address-on-a-remote-payment-method",
+    "d": "2026-12-15"
    },
    {
-    "t": "Mirakl与Dogma Alares合作加速土耳其电商增长",
-    "s": "ChannelX",
-    "u": "https://channelx.world/2026/06/mirakl-dogma-alares-to-accelerate-ecommerce-growth-in-turkey/",
-    "d": "2026-06-09"
-   }
-  ],
-  "compliance-fulfillment": [
-   {
-    "t": "DSW母公司Q1财报后股价暴跌近22%",
-    "s": "Footwear News",
-    "u": "https://wwd.com/footwear-news/shoe-industry-news/dsw-parent-designer-brands-stock-price-falls-q1-earnings-1239003688/",
-    "d": "2026-06-09"
-   },
-   {
-    "t": "欧盟启动跨地中海可再生能源与清洁技术合作倡议",
-    "s": "EU 委员会新闻",
-    "u": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_1319",
-    "d": "2026-06-09"
-   },
-   {
-    "t": "欧盟专员发布2026年毒品报告",
-    "s": "EU 委员会新闻",
-    "u": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_1308",
-    "d": "2026-06-09"
+    "t": "Buy again in customer accounts now supports subscriptions, customizations, and add-ons",
+    "s": "Shopify 商家更新日志",
+    "u": "https://changelog.shopify.com/posts/buy-again-in-customer-accounts-now-supports-subscriptions-customizations-and-add-ons",
+    "d": "2026-12-15"
    }
   ],
   "market-product": [
    {
-    "t": "Boots所有者洽谈百亿美元出售",
-    "s": "Business of Fashion",
-    "u": "https://www.businessoffashion.com/news/beauty/report-boots-owner-in-talks-on-possible-10-billion-sale/",
-    "d": "2026-06-09"
-   },
-   {
-    "t": "康涅狄格州成第二个监管动态定价州",
+    "t": "Victoria’s Secret freight costs rise as some logistics go in-house",
     "s": "Retail Dive",
-    "u": "https://www.retaildive.com/news/connecticut-new-york-dynamic-pricing-bills-grocery-retail/822337/",
-    "d": "2026-06-09"
+    "u": "https://www.retaildive.com/news/victorias-secret-freight-costs-rise-q3/877201/",
+    "d": "2026-12-15"
    },
    {
-    "t": "StockX今夏推直播购物",
-    "s": "Business of Fashion",
-    "u": "https://www.businessoffashion.com/briefings/sports/the-kicks-you-wear-why-stockx-is-launching-live-shopping/",
-    "d": "2026-06-09"
+    "t": "Swedish ecommerce increased 7% in Q3",
+    "s": "Ecommerce News Europe",
+    "u": "https://ecommercenews.eu/swedish-ecommerce-increased-7-in-q3/",
+    "d": "2026-12-15"
+   },
+   {
+    "t": "State Farm’s talking stanchion pad returns to support basketball marketing",
+    "s": "Marketing Dive",
+    "u": "https://www.marketingdive.com/news/state-farms-talking-stanchion-pad-returns-to-support-basketball-marketing/877203/",
+    "d": "2026-12-14"
+   }
+  ],
+  "compliance-fulfillment": [
+   {
+    "t": "NYC’s surveillance pricing ban takes effect",
+    "s": "Retail Dive",
+    "u": "https://www.retaildive.com/news/new-york-city-retail-surveillance-pricing-ban-takes-effect/877372/",
+    "d": "2026-12-15"
    }
   ],
   "brand-retail": [
    {
-    "t": "乐高推出圣家堂套装纪念高迪逝世百年",
-    "s": "Dezeen 设计",
-    "u": "https://www.dezeen.com/2026/06/09/lego-sagrada-familia-largest-set-antoni-gaudi-dezeen-debate/",
-    "d": "2026-06-09"
+    "t": "Brands Briefing: This bag brand has a 5X growth plan — and it’s betting on loyalty to get there",
+    "s": "Modern Retail",
+    "u": "https://www.modernretail.co/operations/brands-briefing-this-bag-brand-has-a-5x-growth-plan-and-its-betting-on-loyalty-to-get-there/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+    "d": "2026-12-15"
    },
    {
-    "t": "Bed Bath & Beyond继续收购狂潮",
-    "s": "Retail Dive",
-    "u": "https://www.retaildive.com/news/bed-bath-beyond-acquisition-installation-renovation/822351/",
-    "d": "2026-06-09"
+    "t": "New York or Nowhere moves into Rockefeller Center, leaning into its popularity with tourists",
+    "s": "Modern Retail",
+    "u": "https://www.modernretail.co/marketing/new-york-or-nowhere-moves-into-rockefeller-center-leaning-into-its-popularity-with-tourists/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+    "d": "2026-12-15"
    },
    {
-    "t": "Creative Spark为脱发品牌Leo打造大胆直白形象",
-    "s": "BP&O 品牌标识案例",
-    "u": "https://bpando.org/2026/06/09/creative-spark-hair-loss-brand-leo/",
-    "d": "2026-06-09"
+    "t": "Glossy 50 2026: The people who shaped fashion and beauty this year",
+    "s": "Glossy",
+    "u": "https://www.glossy.co/announcement/glossy-50-2026-the-people-who-shaped-fashion-and-beauty-this-year/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+    "d": "2026-12-14"
    }
   ]
  }
