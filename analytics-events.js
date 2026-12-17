@@ -59,6 +59,11 @@
       track('view_briefs', { dest: destOf(href), label: labelOf(a) });
       return;
     }
+    // ④ 看独立站市场地图
+    if (/^\/markets(\/|$)/.test(href)) {
+      track('view_markets', { dest: destOf(href), label: labelOf(a) });
+      return;
+    }
   }
 
   document.addEventListener('submit',e=>{if(e.target.id==='sq-intake' && e.target.elements.product.value.trim()) track('create_mail_draft');},true);

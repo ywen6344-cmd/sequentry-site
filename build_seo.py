@@ -34,7 +34,7 @@ STATIC_TAIL = [
     ("/report/01/", "2026-05-27", "monthly", "0.8"),
     ("/report/semrush-ai-visibility-2026/", "2026-08-05", "monthly", "0.8"),
     ("/markets/", "2026-12-16", "weekly", "0.8"),
-    ("/about/", "2026-12-16", "monthly", "0.7"),
+    ("/about/", "2026-12-17", "monthly", "0.7"),
 ]
 
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
@@ -80,7 +80,7 @@ def _url_block(loc: str, lastmod: str, freq: str, prio: str) -> str:
 
 
 def build_sitemap(briefs: list[dict]) -> str:
-    newest = "2026-12-16"
+    newest = "2026-12-17"
     blocks = [
         _url_block("/", newest, "weekly", "1.0"),
         _url_block("/briefs/", briefs[0]["date"] if briefs else newest, "monthly", "0.7"),

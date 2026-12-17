@@ -85,14 +85,23 @@
   const address='yanhang@sequentry.com';
   const needs={
     check:['发来一款产品，看看先改哪里。','我们会用一页纸说明问题、判断依据和建议。没有官网，也可以从一款产品说起。'],
+    visual:['发来产品或链接，聊聊视觉交付。','Twinlit 负责主辅图、双端 A+、多色变体与产品短视频。告诉我们品类和大致套数，方便准备适配样张与报价。'],
+    storefront:['聊聊你的第一版品牌独立站。','告诉我们产品、目标市场和现有素材，方便我们梳理站点结构、分工与报价。'],
     quote:['你想先做哪一部分？','告诉我们现有材料、希望完成的工作和交付形式，方便我们梳理方案与报价。'],
     partner:['聊聊产品和合作想法。','介绍你的产品优势、现有销售渠道和需要双方共同承担的工作。']
   };
   let origin='';
+  function placeholderFor(){
+    if(f.need.value==='visual') return '例如，亚马逊户外水杯，需要主辅图、双端 A+、4 个颜色变体和产品短视频。';
+    if(f.need.value==='storefront') return '例如，工厂做户外电源，准备面向北美搭建品牌独立站。';
+    if(f.stage.value==='upgrade') return '请写下店铺或在售产品链接，以及主要销售市场。';
+    return '例如，准备把户外电源卖到北美，还没有官网。';
+  }
   function renderNeed(){
-    const [title,note]=needs[f.need.value];
+    const [title,note]=needs[f.need.value]||needs.check;
     $('#sq-consult-title').textContent=title;
     $('#sq-consult-note').textContent=note;
+    f.product.placeholder=placeholderFor();
   }
   function write(){
     form.hidden=false;draft.hidden=true;dialog.scrollTop=0;
@@ -100,7 +109,6 @@
   function consult(trigger){
     f.need.value=trigger?.dataset.inquiry||'check';
     f.stage.value=trigger?.dataset.stage||'';
-    f.product.placeholder=f.stage.value==='upgrade'?'请写下店铺或在售产品链接，以及主要销售市场。':'例如，准备把户外电源卖到北美，还没有官网。';
     origin=trigger?.dataset.from||'';
     renderNeed();write();show(dialog);
   }
@@ -109,6 +117,7 @@
     e.preventDefault();consult(a);
   }));
   f.need.addEventListener('change',renderNeed);
+  f.stage.addEventListener('change',()=>f.product.placeholder=placeholderFor());
   f.product.addEventListener('input',()=>f.product.setCustomValidity(''));
   form.addEventListener('submit',e=>{
     e.preventDefault();
@@ -134,6 +143,8 @@
   function followAnchor(){
     if(location.hash==='#contact'&&!dialog.open)consult();
     if(location.hash==='#method'&&$('#method'))$('#method').open=true;
+    if(location.hash==='#start'&&$('#storefront'))$('#storefront').scrollIntoView();
+    if(location.hash==='#upgrade'&&$('#brand'))$('#brand').scrollIntoView();
   }
   followAnchor();
   window.addEventListener('hashchange',followAnchor);
