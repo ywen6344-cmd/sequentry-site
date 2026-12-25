@@ -1,36 +1,96 @@
-body[data-sq="home"]{--ink:var(--sq-ink);--mut:var(--sq-ink-sub);--navy:var(--sq-deep);--paper:var(--sq-paper);--white:var(--sq-paper-white);--blue:var(--sq-accent);--rule:#0a213329;--serif:"SQ Serif","Noto Serif SC","Source Han Serif SC","Songti SC",SimSun,serif;--sans:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;--mono:"JetBrains Mono",Consolas,monospace}
-main a:focus-visible,main summary:focus-visible,main select:focus-visible,main textarea:focus-visible,main input:focus-visible,main button:focus-visible{outline:3px solid #7ea3ff;outline-offset:4px}
+/* 序引延航首页样式 · Brand v4.0（无衬线 Funnel Sans + Noto Sans SC / 潮线图形 / 克制动效） */
+body[data-sq="home"]{
+  --ink:var(--sq-ink);
+  --mut:var(--sq-ink-sub);
+  --navy:var(--sq-deep);
+  --paper:var(--sq-paper);
+  --white:var(--sq-paper-white);
+  --blue:var(--sq-accent);
+  --rule:rgba(10,33,51,.16);
+  --serif:var(--sq-font-sans);
+  --sans:var(--sq-font-sans);
+  --mono:"JetBrains Mono",Consolas,monospace;
+}
+main a:focus-visible,main summary:focus-visible,main select:focus-visible,main textarea:focus-visible,main input:focus-visible,main button:focus-visible{outline:3px solid var(--sq-accent-dark);outline-offset:4px}
 main p,main h1,main h2,main h3,main h4,main figure,main dl,main dd{margin:0}
 main img{display:block;max-width:100%}
-main h1,main h2,main h3,main h4,main .serif{font-family:var(--serif);font-weight:600;line-height:1.4;letter-spacing:-.025em;text-wrap:balance}
-main h2{font-size:clamp(28px,3vw,44px)}
-main h3{font-size:clamp(22px,2vw,30px)}
+main h1,main h2,main h3,main h4,main .serif{font-family:var(--sq-title-family,var(--sans));font-weight:560;line-height:1.38;letter-spacing:-.012em;text-wrap:balance}
+main h2{font-size:clamp(28px,2.9vw,42px)}
+main h3{font-size:clamp(21px,1.95vw,29px)}
 main b,main strong{font-weight:600}
-main p{color:var(--mut);text-wrap:pretty}
+main p{font-weight:430;color:var(--mut);text-wrap:pretty}
 main .mono{font:12px/1.6 var(--mono);letter-spacing:.04em}
-main .wrap{width:min(88%,1240px);margin:auto}
+main .wrap{width:min(88%,1240px);margin:auto;position:relative;z-index:1}
 main .section{padding-block:clamp(56px,6.2vw,104px)}
-main .dark{background:var(--navy);color:var(--paper)}
-main .light{background:var(--white)}
-main .eyebrow{font:500 13px/1.6 var(--sans);letter-spacing:.09em;color:var(--blue)}
+main .dark{background:var(--navy);color:var(--paper);position:relative;overflow:hidden;isolation:isolate}
+main .light{background:var(--white);position:relative;overflow:hidden;isolation:isolate}
+main .eyebrow{font:500 13px/1.6 var(--sans);letter-spacing:.08em;color:var(--blue);font-variant-numeric:tabular-nums}
 main .dark .eyebrow{color:var(--sq-deep-sub)}
 main .lead{margin-top:18px;max-width:44em;font-size:16.5px;line-height:1.95}
 main .section h2{margin-top:12px}
-main .link{color:var(--blue);font-weight:600;display:inline-block;font-size:15px;line-height:1.8;box-shadow:0 1px currentColor;transition:color var(--sq-dur-micro),box-shadow var(--sq-dur-micro)}
+main .link{color:var(--blue);font-weight:560;display:inline-block;font-size:15px;line-height:1.8;box-shadow:0 1px currentColor;transition:color var(--sq-dur-micro) var(--sq-ease-out),box-shadow var(--sq-dur-micro) var(--sq-ease-out)}
 main .link:hover{color:var(--blue);box-shadow:0 2px currentColor}
 main .onDark{color:var(--paper)}
 main .onDark:hover{color:var(--sq-accent-dark)}
 
+/* Brand v4.0 潮线视觉层（严格避开主文字区，保留深浅硬切） */
+main .sq-wave-hero{
+  position:absolute;
+  right:-2%;
+  bottom:-6%;
+  width:min(74vw,980px);
+  aspect-ratio:320/180;
+  background:url("/assets/sq/waves/wave10.svg") right bottom/contain no-repeat;
+  opacity:.82;
+  pointer-events:none;
+  z-index:0;
+  -webkit-mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.35) 30%,#000 62%);
+  mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.35) 30%,#000 62%);
+  animation:sq-wave-breath 9s ease-in-out infinite;
+}
+main .light#insights::after{
+  content:"";
+  position:absolute;
+  right:0;
+  bottom:-10px;
+  width:min(40vw,460px);
+  aspect-ratio:148/210;
+  background:url("/assets/sq/waves/wave06.svg") right bottom/contain no-repeat;
+  opacity:.72;
+  pointer-events:none;
+  z-index:0;
+}
+main .dark.end::after{
+  content:"";
+  position:absolute;
+  right:0;
+  bottom:-36px;
+  width:min(44vw,520px);
+  aspect-ratio:230/310;
+  background:url("/assets/sq/waves/wave07.svg") right bottom/contain no-repeat;
+  opacity:.92;
+  pointer-events:none;
+  z-index:0;
+}
+
 /* 第 1 屏：单栏大留白宣言 */
-main .hero-manifesto{padding:clamp(74px,8.5vw,136px) 0 clamp(80px,9vw,142px);max-width:980px}
-main .hero-manifesto .over{display:flex;align-items:center;gap:16px;color:#bdcdd8;font-size:13.5px;letter-spacing:.14em}
-main .hero-manifesto .over:before{content:"";width:36px;height:1px;background:#dfc092}
-main .hero-manifesto h1{font-size:clamp(30px,3.9vw,56px);line-height:1.34;letter-spacing:-.025em;margin:28px 0 26px;color:var(--paper);max-width:24em;text-wrap:balance}
-main .hero-lead{color:#c3d1dc;max-width:42em;font-size:clamp(16px,1.25vw,18.5px);line-height:1.95}
+main .hero-manifesto{padding:clamp(74px,8.5vw,136px) 0 clamp(80px,9vw,142px);max-width:960px}
+main .hero-manifesto .over{display:flex;align-items:center;gap:16px;color:#bdcdd8;font:480 13.5px/1.6 var(--sans);letter-spacing:.12em}
+main .hero-manifesto .over:before{content:"";width:36px;height:1px;background:var(--sq-foil-dark)}
+main .hero-manifesto h1{font-size:clamp(30px,3.8vw,54px);font-weight:560;line-height:1.34;letter-spacing:-.015em;margin:28px 0 26px;color:var(--paper);max-width:22.5em;text-wrap:balance}
+main .hero-lead{color:#c3d1dc;max-width:41em;font-size:clamp(16px,1.2vw,18px);line-height:1.95}
 main .actions{display:flex;align-items:center;gap:30px;margin-top:38px;flex-wrap:wrap}
-main .primary{display:inline-flex;align-items:center;justify-content:center;gap:14px;min-height:48px;padding:10px 24px;background:var(--paper);color:var(--navy);font-size:15px;font-weight:600;border-radius:2px;transition:background-color var(--sq-dur-micro),color var(--sq-dur-micro)}
+main .primary{display:inline-flex;align-items:center;justify-content:center;gap:14px;min-height:48px;padding:10px 24px;background:var(--paper);color:var(--navy);font-size:15px;font-weight:560;border-radius:2px;transition:background-color var(--sq-dur-micro) var(--sq-ease-out),color var(--sq-dur-micro) var(--sq-ease-out),transform var(--sq-dur-micro) var(--sq-ease-out)}
 main .primary:hover{background:#fff}
-main .under{display:inline-block;text-align:left;font-size:15px;font-weight:500;border-bottom:1px solid currentColor;line-height:1.9;transition:color var(--sq-dur-micro)}
+main .under{display:inline-block;text-align:left;font-size:15px;font-weight:500;border-bottom:1px solid currentColor;line-height:1.9;transition:color var(--sq-dur-micro) var(--sq-ease-out)}
+
+/* Brand v4.0 开屏序列揭示（55ms 阶梯，cubic-bezier(0.22, 1, 0.36, 1)） */
+@keyframes sq-rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes sq-wave-breath{0%,100%{transform:translate(0,0)}50%{transform:translate(6px,-6px)}}
+main .hero-manifesto .over{animation:sq-rise 520ms var(--sq-ease-out) 0ms both}
+main .hero-manifesto h1{animation:sq-rise 680ms var(--sq-ease-out) 55ms both}
+main .hero-manifesto .hero-lead{animation:sq-rise 680ms var(--sq-ease-out) 110ms both}
+main .hero-manifesto .actions{animation:sq-rise 680ms var(--sq-ease-out) 165ms both}
 
 /* 第 2 屏：序引生态三列细线网格 */
 main .sectionhead{display:grid;grid-template-columns:1.1fr .9fr;gap:8%;align-items:end;margin-bottom:42px}
@@ -40,41 +100,47 @@ main .door{padding:34px 30px 38px;display:flex;flex-direction:column;align-items
 main .door:first-child{padding-left:0}
 main .door:last-child{padding-right:0}
 main .door+.door{border-left:1px solid var(--rule)}
+body.sq-motion-ready main .door{opacity:0;transform:translateY(10px);transition:opacity 540ms var(--sq-ease-out),transform 540ms var(--sq-ease-out)}
+body.sq-motion-ready main .doors.is-in .door{opacity:1;transform:none}
+body.sq-motion-ready main .doors.is-in .door:nth-child(2){transition-delay:var(--sq-dur-stagger)}
+body.sq-motion-ready main .doors.is-in .door:nth-child(3){transition-delay:calc(var(--sq-dur-stagger) * 2)}
 main .eco-head{display:flex;align-items:center;gap:10px;min-height:28px;margin-bottom:8px}
 main .eco-head img{width:24px;height:24px;flex:none}
-main .eco-mark-box{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:3px;background:var(--navy);color:#dfc092;font:600 10.5px/1 var(--mono);letter-spacing:.04em;flex:none}
 main .eco-atlas-tag{color:var(--sq-atlas-signal)}
-main .door h3{margin:8px 0 14px;font-size:clamp(21px,1.8vw,27px);line-height:1.42;color:var(--ink)}
+main .door h3{margin:8px 0 14px;font-size:clamp(20px,1.75vw,26px);line-height:1.42;color:var(--ink)}
 main .door>p{margin:0 0 22px;max-width:26em;font-size:15px;line-height:1.88;flex:1}
-main .eco-note{font:12.5px/1.6 var(--sans);color:var(--sq-ink-muted);padding-top:14px;border-top:1px solid var(--rule);width:100%;margin-bottom:18px}
+main .eco-note{display:flex;align-items:center;gap:8px;font:440 12.5px/1.6 var(--sans);font-variant-numeric:tabular-nums;color:var(--sq-ink-muted);padding-top:14px;border-top:1px solid var(--rule);width:100%;margin-bottom:18px}
+/* Brand v4.0 海图专属陶橙雷达信号脉冲（1900ms 单圈细涟漪，仅限海图使用） */
+main .sq-radar-dot{position:relative;display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--sq-atlas-signal);flex:none}
+main .sq-radar-dot::after{content:"";position:absolute;inset:-2px;border-radius:50%;border:1px solid var(--sq-atlas-signal);animation:sq-radar-ping var(--sq-dur-radar) var(--sq-ease-out) infinite}
 main .wb-atlas-cta{color:var(--sq-atlas-signal)}
 main .wb-atlas-cta:hover{color:var(--sq-atlas-signal);box-shadow:0 2px currentColor}
 
 /* 第 3 屏：序引智库 */
 main .feature{display:grid;grid-template-columns:1.08fr 1fr;gap:6%;align-items:center;margin-top:8px}
 main .featpic{background:var(--navy);position:relative;overflow:hidden}
-main .featpic img{width:100%;aspect-ratio:1.52;object-fit:cover;object-position:50% 36%;transition:filter .22s}
-main .featpic:hover img{filter:brightness(1.06)}
-main .feature h3{margin:14px 0 18px;font-size:clamp(25px,2.25vw,34px)}
+main .featpic img{width:100%;aspect-ratio:1.52;object-fit:cover;object-position:50% 36%;transition:filter var(--sq-dur-micro) var(--sq-ease-out),transform 420ms var(--sq-ease-out)}
+main .featpic:hover img{filter:brightness(1.05);transform:scale(1.012)}
+main .feature h3{margin:14px 0 18px;font-size:clamp(24px,2.2vw,33px)}
 main .feature h3 a:hover,main .other a:hover{color:var(--blue)}
 main .feature .note{margin:16px 0 20px;font-size:13.5px;color:var(--sq-ink-muted)}
 main .evidence{padding:16px 0 0;border-top:1px solid var(--rule);margin-top:20px;font-size:14.5px;line-height:1.8}
 main .other{display:grid;grid-template-columns:1fr 1fr;gap:6%;margin-top:40px}
 main .other>div{border-top:1px solid var(--rule);padding-top:22px;display:flex;flex-direction:column}
-main .other h4{margin-top:9px;font-size:21px;color:var(--ink)}
+main .other h4{margin-top:9px;font-size:20px;color:var(--ink)}
 main .other p{font-size:15px;margin-top:9px;flex:1}
-main .other a{display:block;font-size:15px;color:var(--sq-accent);margin-top:14px;font-weight:600}
+main .other a{display:block;font-size:15px;color:var(--sq-accent);margin-top:14px;font-weight:560}
 main .tools-line{border-top:1px solid var(--rule);padding:30px 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:5%;margin-top:42px}
 main .tools-line a{display:block}
 main .tools-line a:hover h4{color:var(--blue)}
-main .tools-line h4{font-size:21px;color:var(--ink);transition:color var(--sq-dur-micro)}
+main .tools-line h4{font-size:20px;color:var(--ink);transition:color var(--sq-dur-micro) var(--sq-ease-out)}
 main .tools-line p{font-size:14.5px;margin-top:10px;line-height:1.8}
 
 /* 第 4 屏：底部自然联系 */
 main .end h2{max-width:20em;color:var(--paper)}
 main .end .lead{color:#c1d0db;max-width:42em}
-main .contact-meta{margin-top:22px;font-size:14.5px;color:#dfc092;letter-spacing:.02em}
-main .contact-meta a{color:var(--paper);border-bottom:1px solid rgba(245,243,236,.35);padding-bottom:2px;transition:border-color var(--sq-dur-micro),color var(--sq-dur-micro)}
+main .contact-meta{margin-top:22px;font:450 14.5px/1.8 var(--sans);font-variant-numeric:tabular-nums;color:var(--sq-foil-dark);letter-spacing:.02em}
+main .contact-meta a{color:var(--paper);border-bottom:1px solid rgba(245,243,236,.35);padding-bottom:2px;transition:border-color var(--sq-dur-micro) var(--sq-ease-out),color var(--sq-dur-micro) var(--sq-ease-out)}
 main .contact-meta a:hover{color:#fff;border-color:#fff}
 
 @media(max-width:1020px){
@@ -84,10 +150,11 @@ main .contact-meta a:hover{color:#fff;border-color:#fff}
   main .door,main .door:first-child,main .door:last-child,main .door+.door{padding:26px 0}
   main .door+.door{border-left:0;border-top:1px solid var(--rule)}
   main .door>p{max-width:42em}
+  main .sq-wave-hero{width:88vw;opacity:.56}
 }
 @media(max-width:780px){
   main .hero-manifesto{padding:52px 0 60px}
-  main .hero-manifesto h1{font-size:clamp(26px,6.4vw,40px);margin:20px 0 18px}
+  main .hero-manifesto h1{font-size:clamp(26px,6.4vw,38px);margin:20px 0 18px}
   main .hero-manifesto .over{font-size:12px}
   main .hero-lead{font-size:15.5px;line-height:1.85}
   main .actions{margin-top:28px;gap:22px}
@@ -95,6 +162,9 @@ main .contact-meta a:hover{color:#fff;border-color:#fff}
   main .sectionhead{margin-bottom:28px}
   main .other{margin-top:28px}
   main .tools-line{margin-top:32px;padding-top:24px}
+  main .sq-wave-hero{width:118vw;right:-14%;bottom:-4%;opacity:.36}
+  main .light#insights::after{width:62vw;opacity:.45}
+  main .dark.end::after{width:68vw;opacity:.55}
 }
 @media(max-width:520px){
   main .wrap{width:89%}
@@ -104,4 +174,8 @@ main .contact-meta a:hover{color:#fff;border-color:#fff}
   main .hero-manifesto h1 br{display:none}
   main .primary{min-height:46px;padding:9px 18px;font-size:14px}
   main .under,main .link{font-size:14px}
+}
+@media(prefers-reduced-motion:reduce){
+  main .sq-wave-hero,main .sq-radar-dot::after,main .hero-manifesto .over,main .hero-manifesto h1,main .hero-manifesto .hero-lead,main .hero-manifesto .actions{animation:none!important}
+  body.sq-motion-ready main .door{opacity:1!important;transform:none!important;transition:none!important}
 }

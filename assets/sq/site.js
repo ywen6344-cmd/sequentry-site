@@ -207,4 +207,24 @@
     };
     filter();
   }
+
+  /* Brand v4.0 生态列 55ms 阶梯渐入（监听 .doors 容器统一触发，避免窄屏单卡滞留；遵循 prefers-reduced-motion） */
+  const doorsWrap = $('.doors');
+  if (doorsWrap && !matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window) {
+    document.body.classList.add('sq-motion-ready');
+    const revealDoors = () => doorsWrap.classList.add('is-in');
+    const r = doorsWrap.getBoundingClientRect();
+    if (r.top < window.innerHeight * 0.96 || location.hash.startsWith('#eco')) {
+      revealDoors();
+    } else {
+      const io = new IntersectionObserver(entries => {
+        if (entries.some(e => e.isIntersecting)) {
+          revealDoors();
+          io.disconnect();
+        }
+      }, { threshold: 0.02 });
+      io.observe(doorsWrap);
+      window.addEventListener('hashchange', revealDoors, { once: true });
+    }
+  }
 })();

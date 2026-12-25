@@ -1,8 +1,8 @@
 {
   "version": "4.0",
-  "date": "2026-12-16",
+  "date": "2026-12-22",
   "scheme": "01 · 经典深海蓝（三层色彩架构）",
-  "status": "正式定稿：序引延航（双帆构造圆）与序引海图（测深圆徽）共用母底层，信号色区分品牌，业务三色满足 WCAG AA >= 4.6:1",
+  "status": "延航与海图共享底色和字体。陶橙用于海图信号，暖金模拟金属工艺。",
   "identity": {
     "deepSea": {
       "hex": "#0A2133",
@@ -46,16 +46,16 @@
     },
     "foil": {
       "hex": "#B89564",
-      "use": "研究报告、精装书封与高定细线暖箔金（浅底，不作 UI 按钮）"
+      "use": "浅底金属工艺模拟，不用于正文或按钮"
     },
     "foilDark": {
       "hex": "#DFC092",
-      "use": "深底上的暖箔金烫印与编目线"
+      "use": "暖金 · 深底金属与黄铜书签工艺模拟"
     }
   },
   "text": {
     "onLight": {
-      "primary": "#0E1D2B",
+      "primary": "#0A2133",
       "secondary": "#475A69",
       "muted": "#6C7D8A"
     },
@@ -67,12 +67,12 @@
   },
   "roles": {
     "team": {
-      "name": "延航蓝 · 团队执行 / 品牌 / 行动",
+      "name": "钴蓝 · 延航栏目与行动",
       "onLight": "#1A4BB8",
       "onDark": "#7EA3FF"
     },
     "ai": {
-      "name": "海水青 · AI 与 Agent",
+      "name": "测深青 · AI 与已核实状态",
       "onLight": "#0D7A70",
       "onDark": "#4BC6B8"
     },
@@ -87,15 +87,57 @@
       "onDark": "#FF9D73"
     }
   },
+  "materials": {
+    "deep": {
+      "name": "深海蓝",
+      "hex": "#0A2133",
+      "use": "主标、深色封面、标题"
+    },
+    "paper": {
+      "name": "暖纸白",
+      "hex": "#F5F3EC",
+      "use": "浅色页面与深底反白"
+    },
+    "white": {
+      "name": "瓷白",
+      "hex": "#FCFBF7",
+      "use": "屏幕内容区和浅底层次"
+    },
+    "blue": {
+      "name": "钴蓝",
+      "hex": "#1A4BB8",
+      "use": "栏目与重点信息"
+    },
+    "silver": {
+      "name": "浅钴蓝",
+      "hex": "#7EA3FF",
+      "use": "深底曲线和信号点"
+    },
+    "teal": {
+      "name": "测深青",
+      "hex": "#0D7A70",
+      "use": "已核实的信息与状态"
+    },
+    "gold": {
+      "name": "暖金",
+      "hex": "#DFC092",
+      "use": "金属材质屏幕模拟"
+    },
+    "slate": {
+      "name": "灰蓝",
+      "hex": "#475A69",
+      "use": "浅底正文和次要信息"
+    }
+  },
   "contrastAudit": {
-    "seqAccentOnPaper": "6.9:1",
-    "roleAiOnPaper": "4.7:1",
-    "roleHumanOnPaper": "5.1:1",
-    "atlasSignalOnPaper": "4.6:1",
-    "seqAccentDarkOnDeep": "6.7:1",
-    "roleAiDarkOnDeep": "7.9:1",
-    "roleHumanDarkOnDeep": "8.3:1",
-    "atlasSignalDarkOnDeep": "8.1:1"
+    "seqAccentOnPaper": "6.90:1",
+    "seqAccentDarkOnDeep": "6.70:1",
+    "roleAiOnPaper": "4.69:1",
+    "roleAiDarkOnDeep": "7.88:1",
+    "roleHumanOnPaper": "5.12:1",
+    "roleHumanDarkOnDeep": "8.26:1",
+    "atlasSignalOnPaper": "4.59:1",
+    "atlasSignalDarkOnDeep": "8.08:1"
   },
   "retired": [
     "#596579",
@@ -104,5 +146,71 @@
     "#B5BEC9",
     "#2859FF",
     "#51317D"
+  ],
+  "swatches": [
+    {
+      "name": "深海蓝",
+      "hex": "#0A2133"
+    },
+    {
+      "name": "暖纸白",
+      "hex": "#F5F3EC"
+    },
+    {
+      "name": "瓷白",
+      "hex": "#FCFBF7"
+    },
+    {
+      "name": "深蓝",
+      "hex": "#112D43"
+    },
+    {
+      "name": "钴蓝",
+      "hex": "#1A4BB8"
+    },
+    {
+      "name": "浅钴蓝",
+      "hex": "#7EA3FF"
+    },
+    {
+      "name": "测深青",
+      "hex": "#0D7A70"
+    },
+    {
+      "name": "浅青",
+      "hex": "#4BC6B8"
+    },
+    {
+      "name": "海图陶橙",
+      "hex": "#BD4825"
+    },
+    {
+      "name": "海图浅橙",
+      "hex": "#FF9D73"
+    },
+    {
+      "name": "人工判断琥珀",
+      "hex": "#945912"
+    },
+    {
+      "name": "人工判断浅琥珀",
+      "hex": "#E8AD5A"
+    },
+    {
+      "name": "灰蓝",
+      "hex": "#475A69"
+    },
+    {
+      "name": "浅灰蓝",
+      "hex": "#A9BAC6"
+    },
+    {
+      "name": "暖金浅底工艺",
+      "hex": "#B89564"
+    },
+    {
+      "name": "暖金深底工艺",
+      "hex": "#DFC092"
+    }
   ]
 }

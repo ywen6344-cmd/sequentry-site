@@ -14,9 +14,9 @@
   --sq-blue:#1A4BB8;--sq-blue-d:#7EA3FF;--sq-horizon:#7EA3FF;
   --sq-ai:#0D7A70;--sq-ai-d:#4BC6B8;--sq-hu:#945912;--sq-hu-d:#E8AD5A;
   --sq-terra:#BD4825;--sq-terra-d:#FF9D73;--sq-foil:#DFC092;
-  --sq-serif:"SQ Serif","Noto Serif SC","Source Han Serif SC","Songti SC","STSong",serif;
-  --sq-latin:"Source Serif 4","SQ Serif","Noto Serif SC",Georgia,serif;
-  --sq-sans:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  --sq-serif:var(--sq-font-sans);
+  --sq-latin:var(--sq-font-latin-sans);
+  --sq-sans:var(--sq-font-sans);
   --sq-mono:"JetBrains Mono",ui-monospace,Consolas,monospace;
 
   /* 旧页面变量 → Brand v4.0 经典深海蓝三层色板 */
@@ -41,10 +41,11 @@ body{background-color:var(--sq-paper);background-image:none;color:var(--sq-ink);
 :focus-visible{outline:1.5px solid var(--sq-blue);outline-offset:3px}
 .sqh :focus-visible,.sqf :focus-visible,.sqp :focus-visible{outline-color:var(--sq-blue-d)}
 
-/* ---------- 标题区：深海底，和正文纸色硬切 ---------- */
+/* ---------- 标题区：深海底 + Brand v4.0 右上潮线，和正文纸色硬切 ---------- */
 .sqp{position:relative;isolation:isolate;overflow:hidden;padding:96px 0 84px;background:var(--sq-deep);color:var(--sq-dt1);font-family:var(--sq-sans);text-align:left}
+.sqp::after{content:"";position:absolute;right:-2%;top:0;width:min(58vw,720px);height:100%;background:url("/assets/sq/waves/wave02.svg") right 6%/auto 235% no-repeat;opacity:.68;pointer-events:none;z-index:0;-webkit-mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.45) 34%,#000 72%);mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.45) 34%,#000 72%)}
 .sqp-engrave{position:absolute;inset:0;z-index:-1;width:100%;height:100%;pointer-events:none;-webkit-mask-image:radial-gradient(ellipse 60% 95% at 88% 36%,#000 16%,transparent 72%);mask-image:radial-gradient(ellipse 60% 95% at 88% 36%,#000 16%,transparent 72%)}
-.sqp-in{width:min(1240px,calc(100% - 48px));margin:0 auto}
+.sqp-in{position:relative;z-index:1;width:min(1240px,calc(100% - 48px));margin:0 auto}
 .sqp[data-w="article"] .sqp-in{width:min(720px,calc(100% - 48px))}
 .sqp[data-w="report"] .sqp-in{width:min(1136px,calc(100% - 48px))}
 .sqp p.sqp-label{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin:0;font:500 12px/1.6 var(--sq-sans);letter-spacing:.24em;color:var(--sq-dt3)}
@@ -108,7 +109,7 @@ article .takeaway .tw-item,article .takeaway p,article .summary-box p,article .t
 /* 数字与对比 */
 article .num-story .num-row,article .key-points .kp-row,article .cmp .cmp-row,article .cmp>div,article .data-card,article .stat,article .big-stat{margin:0 0 10px;padding:20px 24px;background:var(--sq-white);border:0}
 article .data-card,article .big-stat{margin:40px 0;border-top:1px solid var(--sq-ink)}
-article .num-story .num,article .num-story .num-val,article .data-card .dc-num,article .data-card .data-num,article .stat .val,article .big-stat .val{margin:0 0 6px;font:600 34px/1.2 var(--sq-latin);letter-spacing:-.005em;color:var(--sq-ink)}
+article .num-story .num,article .num-story .num-val,article .data-card .dc-num,article .data-card .data-num,article .stat .val,article .big-stat .val{margin:0 0 6px;font:560 34px/1.2 var(--sq-latin);font-variant-numeric:tabular-nums;letter-spacing:-.015em;color:var(--sq-ink)}
 article .num-story .num-desc,article .num-story .desc,article .stat .label,article .data-card .dc-src,article .data-card .data-src,article .big-stat .src,article .stat .src{font-size:13.5px;line-height:1.7;color:var(--sq-mist)}
 article .cmp .cmp-row:last-child,article .cmp .cmp-row.active,article .cmp>div:last-child{border-left:2px solid var(--sq-blue)}
 article .cmp .cmp-label,article .cmp .lbl{font:600 14px/1.5 var(--sq-sans);letter-spacing:.06em}
@@ -176,9 +177,9 @@ body{margin:0}
 .sqp{padding:clamp(38px,4.15vw,68px) 0 clamp(42px,4.6vw,76px)}
 .sqp-engrave{display:none}
 .sqp p.sqp-label{font-size:14px;letter-spacing:.1em}
-.sqp h1.sqp-title,.sqp[data-w] h1.sqp-title{font-size:clamp(29px,3vw,44px);margin-top:17px;line-height:1.42;letter-spacing:-.025em;text-wrap:balance}
+.sqp h1.sqp-title,.sqp[data-w] h1.sqp-title{font-size:clamp(28px,2.9vw,42px);font-weight:560;margin-top:17px;line-height:1.4;letter-spacing:-.012em;text-wrap:balance}
 .sqp p.sqp-lede{margin-top:14px;font-size:17px;line-height:1.85;max-width:42em;color:#c3d1dc}
-.sqp p.sqp-meta{margin-top:24px;padding-top:14px;color:#c3d1dc;font-size:14px;letter-spacing:0}
+.sqp p.sqp-meta{margin-top:24px;padding-top:14px;color:#c3d1dc;font-size:14px;font-variant-numeric:tabular-nums;letter-spacing:0}
 .sqp[data-w=article] .sqp-in,body[data-sq=case] main>article,body[data-sq=brief] main>article{width:min(740px,89%);margin-inline:auto}
 body[data-sq=case] main>article,body[data-sq=brief] main>article,[data-sq=report] .report-wrap.shell{padding-block:48px 76px}
 article a{overflow-wrap:anywhere}
@@ -194,7 +195,7 @@ article .back-link a{font-size:15px}
 [data-sq=markets] .market-row:focus-visible{outline:3px solid var(--sq-accent-dark);outline-offset:-3px}
 @media(max-width:1000px){[data-sq=markets] .workbench-grid{height:auto}}
 @media(max-width:760px){
-.sqp{padding:34px 0 40px}.sqp p.sqp-lede{font-size:16px}.sqp p.sqp-meta{font-size:13px}
+.sqp{padding:34px 0 40px}.sqp::after{width:68vw;opacity:.3}.sqp p.sqp-lede{font-size:16px}.sqp p.sqp-meta{font-size:13px}
 .sqp[data-w=report] .sqp-in{width:89%}
 [data-sq=report] .sqp[data-w=report] h1.sqp-title{font-size:clamp(21px,6.45vw,29px)}
 .sqp-meta time{white-space:nowrap}

@@ -42,22 +42,22 @@
   {
     "file": "assets/logo/svg/sequentry-sail-mark-small-primary.svg",
     "size": "1000 网格",
-    "use": "双帆小尺寸标志（16–32px）· 浅底"
+    "use": "双帆小尺寸标志（16px 至不足 32px）· 浅底"
   },
   {
     "file": "assets/logo/png/sequentry-sail-mark-small-primary.png",
     "size": "1024×1024 透明",
-    "use": "双帆小尺寸标志（16–32px）· 浅底（PNG）"
+    "use": "双帆小尺寸标志（16px 至不足 32px）· 浅底（PNG）"
   },
   {
     "file": "assets/logo/svg/sequentry-sail-mark-small-reverse.svg",
     "size": "1000 网格",
-    "use": "双帆小尺寸标志（16–32px）· 深底"
+    "use": "双帆小尺寸标志（16px 至不足 32px）· 深底"
   },
   {
     "file": "assets/logo/png/sequentry-sail-mark-small-reverse.png",
     "size": "1024×1024 透明",
-    "use": "双帆小尺寸标志（16–32px）· 深底（PNG）"
+    "use": "双帆小尺寸标志（16px 至不足 32px）· 深底（PNG）"
   },
   {
     "file": "assets/logo/svg/sequentry-app-icon-dark.svg",
@@ -82,42 +82,42 @@
   {
     "file": "assets/logo/svg/sequentry-lockup-horizontal-light.svg",
     "size": "3240×1000 网格",
-    "use": "横排组合 · 浅底（文字已转曲）"
+    "use": "横排无衬线组合标 · 浅底（已转曲）"
   },
   {
     "file": "assets/logo/png/sequentry-lockup-horizontal-light.png",
     "size": "2000×617 透明",
-    "use": "横排组合 · 浅底"
+    "use": "横排无衬线组合标 · 浅底"
   },
   {
     "file": "assets/logo/svg/sequentry-lockup-vertical-light.svg",
     "size": "1000×1517 网格",
-    "use": "竖排组合 · 浅底（文字已转曲）"
+    "use": "竖排无衬线组合标 · 浅底（已转曲）"
   },
   {
     "file": "assets/logo/png/sequentry-lockup-vertical-light.png",
     "size": "1200×1820 透明",
-    "use": "竖排组合 · 浅底"
+    "use": "竖排无衬线组合标 · 浅底"
   },
   {
     "file": "assets/logo/svg/sequentry-lockup-horizontal-dark.svg",
     "size": "3240×1000 网格",
-    "use": "横排组合 · 深底（文字已转曲）"
+    "use": "横排无衬线组合标 · 深底（已转曲）"
   },
   {
     "file": "assets/logo/png/sequentry-lockup-horizontal-dark.png",
     "size": "2000×617 透明",
-    "use": "横排组合 · 深底"
+    "use": "横排无衬线组合标 · 深底"
   },
   {
     "file": "assets/logo/svg/sequentry-lockup-vertical-dark.svg",
     "size": "1000×1517 网格",
-    "use": "竖排组合 · 深底（文字已转曲）"
+    "use": "竖排无衬线组合标 · 深底（已转曲）"
   },
   {
     "file": "assets/logo/png/sequentry-lockup-vertical-dark.png",
     "size": "1200×1820 透明",
-    "use": "竖排组合 · 深底"
+    "use": "竖排无衬线组合标 · 深底"
   },
   {
     "file": "assets/logo/svg/sequentry-atlas-mark-primary.svg",
@@ -317,7 +317,7 @@
   {
     "file": "assets/tokens/colors.json",
     "size": "JSON",
-    "use": "v4.0 经典深海蓝三层色板与对比度审计"
+    "use": "延航与海图 · 深浅底色值与对比度"
   },
   {
     "file": "assets/tokens/motion.json",
@@ -333,5 +333,20 @@
     "file": "assets/logo/logo-spec.json",
     "size": "JSON",
     "use": "v4.0 双帆与测深圆徽几何及锁组参数规范"
+  },
+  {
+    "file": "assets/tokens/typography.json",
+    "size": "JSON",
+    "use": "中英文字体、字重、字距与组合标参数"
+  },
+  {
+    "file": "assets/tokens/Sequentry-Atlas.ase",
+    "size": "ASE · RGB",
+    "use": "延航与海图的深浅底配色和金属工艺模拟色"
+  },
+  {
+    "file": "assets/tokens/Funnel_Sans.woff2",
+    "size": "WOFF2",
+    "use": "Funnel Sans · 可变字重 300–800"
   }
 ]

@@ -1,7 +1,7 @@
 {
   "name": "序引延航 Sequentry（双帆构造圆）& 序引海图 Sequentry Atlas（测深圆徽）",
   "version": "4.0",
-  "date": "2026-12-16",
+  "date": "2026-12-22",
   "unit": "1000 × 1000 网格单位（外圆直径 D = 1000，半径 R = 500）",
   "sequentryMark": {
     "master": {
@@ -66,7 +66,7 @@
         "mastWidth": 60,
         "secondaryBaseBarWidth": 60
       },
-      "use": "16–32px 小尺寸专用（Favicon、极小头像与导航微标）"
+      "use": "16px 至不足 32px 小尺寸专用（Favicon、极小头像与导航微标）"
     },
     "opticalCompensation": "深底反白实心圆盘视觉偏重，网页深色顶栏横排时标志高度建议较浅底微缩 5%"
   },
@@ -95,21 +95,35 @@
   },
   "wordmark": {
     "sequentry": {
-      "chinese": "序引延航（思源宋体 600）",
-      "latin": "Sequentry（Source Serif 4）"
+      "chinese": "序引延航 · Noto Sans SC 560 · 0.105em",
+      "latin": "Sequentry · Funnel Sans 510 · 0.026em"
     },
     "atlas": {
-      "chinese": "序引海图（思源黑体 600）",
-      "latin": "Sequentry Atlas（Geist 600）"
+      "chinese": "序引海图 · Noto Sans SC 560 · 0.105em",
+      "latin": "Sequentry Atlas · Funnel Sans 510 · 0.026em"
     },
+    "application": "1.3",
+    "lockup": {
+      "viewBox": [
+        0,
+        0,
+        3240,
+        1000
+      ],
+      "left": 1300,
+      "widthCN": 1910,
+      "widthEN": 1830,
+      "gap": 112
+    },
+    "card": "名片背面组合标按原稿高度 6.6mm 打样，纸边本色。",
     "lockupFiles": {
       "horizontal": "assets/logo/svg/sequentry-lockup-horizontal-{light,dark}.svg（3240×1000，已转曲）",
       "vertical": "assets/logo/svg/sequentry-lockup-vertical-{light,dark}.svg（1000×1517，已转曲）"
     }
   },
-  "clearSpace": "四周最小安全区为标志直径的 25%（0.25D）",
+  "clearSpace": "单独图形至少 0.25D，中英组合标四周至少 0.5D，D 为图形直径",
   "minimumSize": {
     "screen": "主标 32px；小尺寸专用版 16px",
-    "print": "主标 10mm；小尺寸专用版 6mm"
+    "print": "独立主标 10mm，独立小标 6mm。名片组合标按 6.6mm 原稿专项打样"
   }
 }

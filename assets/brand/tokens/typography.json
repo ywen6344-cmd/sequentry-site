@@ -1,0 +1,101 @@
+{
+  "release": "1.3",
+  "status": "序引延航与序引海图共用的中英文字体。仅创始人姓名使用衬线体。",
+  "families": {
+    "sans": {
+      "family": "Noto Sans SC",
+      "src": "NotoSansSC-VF.ttf",
+      "location": "windows",
+      "weights": "100 900"
+    },
+    "serif": {
+      "family": "Noto Serif SC",
+      "src": "NotoSerifSC-VF.ttf",
+      "location": "windows",
+      "weights": "200 900"
+    },
+    "latin": {
+      "family": "Funnel Sans",
+      "src": "Funnel_Sans.woff2",
+      "location": "assets",
+      "weights": "300 800"
+    }
+  },
+  "card": {
+    "width": 90,
+    "height": 54,
+    "logoHeight": 6.6,
+    "logoRight": 7.4,
+    "logoTop": 7.35,
+    "inset": 7.45,
+    "firstRow": 39.8,
+    "secondRow": 46.25,
+    "contactSize": 3.19,
+    "nameSize": 6.4,
+    "titleSize": 2.88
+  },
+  "roles": {
+    "signature": [
+      "latin",
+      460,
+      -0.032
+    ],
+    "title": [
+      "sans",
+      530,
+      0.003
+    ],
+    "englishTitle": [
+      "latin",
+      490,
+      -0.025
+    ],
+    "contact": [
+      "latin",
+      440,
+      0.003
+    ],
+    "body": [
+      "sans",
+      430,
+      0
+    ],
+    "label": [
+      "latin",
+      480,
+      0.06
+    ],
+    "role": [
+      "sans",
+      450,
+      0.07
+    ],
+    "founderName": [
+      "serif",
+      600,
+      0.14
+    ],
+    "brandCN": [
+      "sans",
+      560,
+      0.105
+    ],
+    "brandEN": [
+      "latin",
+      510,
+      0.026
+    ]
+  },
+  "lockup": {
+    "viewBox": [
+      0,
+      0,
+      3240,
+      1000
+    ],
+    "left": 1300,
+    "widthCN": 1910,
+    "widthEN": 1830,
+    "gap": 112
+  }
+}

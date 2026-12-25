@@ -50,13 +50,13 @@ OLD_SITE_CSS_RE = re.compile(r'[ \t]*<link[^>]*href="[^"]*assets/site\.css"[^>]*
 OLD_PAGEFIND_CSS_RE = re.compile(r'[ \t]*<link[^>]*href="/pagefind/pagefind-ui\.css"[^>]*>[ \t]*\n?')
 OLD_SEARCH_MODAL_RE = re.compile(r"[ \t]*<!-- sq-search -->.*?<!-- /sq-search -->[ \t]*\n?", re.S)
 
-# 2026 共用资源块（字体 + 样式 + 脚本），{{REL}} 按页面深度替换，file:// 本地打开也能解析
+# 2026 共用资源块（Brand v4.0 令牌 + Funnel Sans + 自托管 Noto Sans SC + 样式与脚本），{{REL}} 按页面深度替换
 ASSETS_RE = re.compile(r"[ \t]*<!-- sq-2026 -->.*?<!-- /sq-2026 -->[ \t]*\n?", re.S)
 ASSETS_BLOCK = (
     '<!-- sq-2026 -->'
     '<link rel="stylesheet" href="{{REL}}assets/brand/tokens/brand-tokens.css">'
+    '<link rel="stylesheet" href="{{REL}}assets/sq/noto-sans-sc.css">'
     '<link rel="stylesheet" href="{{REL}}assets/fonts.css">'
-    '<link rel="stylesheet" href="{{REL}}assets/sq/fonts.css">'
     '<link rel="stylesheet" href="{{REL}}assets/sq/common.css">'
     '<script defer src="{{REL}}assets/sq/site.js"></script>'
     '<!-- /sq-2026 -->'

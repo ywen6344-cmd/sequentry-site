@@ -1,11 +1,11 @@
-/* Sequentry & Sequentry Atlas Brand Tokens v4.0 (2026-12-16) */
+/* Sequentry × Sequentry Atlas · v4.0 / applications 1.3 */
+@font-face{font-family:"Funnel Sans";font-weight:300 800;font-display:swap;src:url("Funnel_Sans.woff2") format("woff2")}
 :root {
-  /* 1. 共用母底层 */
   --sq-deep: #0A2133;
   --sq-deep-card: #112D43;
   --sq-paper: #F5F3EC;
   --sq-paper-white: #FCFBF7;
-  --sq-ink: #0E1D2B;
+  --sq-ink: #0A2133;
   --sq-ink-sub: #475A69;
   --sq-ink-muted: #6C7D8A;
   --sq-deep-ink: #F5F3EC;
@@ -13,27 +13,53 @@
   --sq-deep-muted: #7F95A6;
   --sq-foil: #B89564;
   --sq-foil-dark: #DFC092;
-
-  /* 2. 品牌信号层 */
   --sq-accent: #1A4BB8;
   --sq-accent-dark: #7EA3FF;
   --sq-atlas-signal: #BD4825;
   --sq-atlas-signal-dark: #FF9D73;
-
-  /* 3. 业务语义三色（WCAG AA >= 4.6:1） */
   --sq-role-team: #1A4BB8;
   --sq-role-team-dark: #7EA3FF;
   --sq-role-ai: #0D7A70;
   --sq-role-ai-dark: #4BC6B8;
   --sq-role-human: #945912;
   --sq-role-human-dark: #E8AD5A;
-
-  /* 4. 字体分层 */
-  --sq-font-serif: "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", serif;
-  --sq-font-latin-serif: "Source Serif 4", Georgia, serif;
-  --sq-font-sans: "Noto Sans SC", "PingFang SC", "Microsoft YaHei UI", system-ui, sans-serif;
-  --sq-font-latin-sans: "Geist", "Inter", "Segoe UI", system-ui, sans-serif;
-  --sq-font-mono: "Geist Mono", "JetBrains Mono", Consolas, monospace;
+  --sq-font-sans: "Funnel Sans", "Noto Sans SC", "PingFang SC", "Microsoft YaHei UI", system-ui, sans-serif;
+  --sq-font-latin-sans: var(--sq-font-sans);
+  --sq-font-founder: "Noto Serif SC", "Songti SC", "SimSun", serif;
+  /* Compatibility aliases. Only the founderName role uses a serif face. */
+  --sq-font-serif: var(--sq-font-sans);
+  --sq-font-latin-serif: var(--sq-font-latin-sans);
+  --sq-font-mono: var(--sq-font-latin-sans);
+  --sq-signature-family: var(--sq-font-latin-sans);
+  --sq-signature-weight: 460;
+  --sq-signature-spacing: -0.032em;
+  --sq-title-family: var(--sq-font-sans);
+  --sq-title-weight: 530;
+  --sq-title-spacing: 0.003em;
+  --sq-englishTitle-family: var(--sq-font-latin-sans);
+  --sq-englishTitle-weight: 490;
+  --sq-englishTitle-spacing: -0.025em;
+  --sq-contact-family: var(--sq-font-latin-sans);
+  --sq-contact-weight: 440;
+  --sq-contact-spacing: 0.003em;
+  --sq-body-family: var(--sq-font-sans);
+  --sq-body-weight: 430;
+  --sq-body-spacing: 0em;
+  --sq-label-family: var(--sq-font-latin-sans);
+  --sq-label-weight: 480;
+  --sq-label-spacing: 0.06em;
+  --sq-role-family: var(--sq-font-sans);
+  --sq-role-weight: 450;
+  --sq-role-spacing: 0.07em;
+  --sq-founderName-family: var(--sq-font-founder);
+  --sq-founderName-weight: 600;
+  --sq-founderName-spacing: 0.14em;
+  --sq-brandCN-family: var(--sq-font-sans);
+  --sq-brandCN-weight: 560;
+  --sq-brandCN-spacing: 0.105em;
+  --sq-brandEN-family: var(--sq-font-latin-sans);
+  --sq-brandEN-weight: 510;
+  --sq-brandEN-spacing: 0.026em;
 
   /* 5. 动效规范 */
   --sq-ease-out: cubic-bezier(0.22, 1, 0.36, 1);
