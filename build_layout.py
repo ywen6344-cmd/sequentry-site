@@ -62,7 +62,7 @@ ASSETS_BLOCK = (
     '<!-- /sq-2026 -->'
 )
 
-# 分析脚本块（Umami + Microsoft Clarity + 事件层）：注入每页 <head>，幂等可刷新。
+# 分析脚本块（Umami + Microsoft Clarity + 事件层 + Cloudflare Web Analytics）：注入每页 <head>，幂等可刷新。
 ANALYTICS_RE = re.compile(r"<!-- sq-analytics -->.*?<!-- /sq-analytics -->", re.S)
 ANALYTICS_BLOCK = (
     '<!-- sq-analytics -->'
@@ -72,10 +72,11 @@ ANALYTICS_BLOCK = (
     'y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})'
     '(window,document,"clarity","script","xa9yl3ejba");</script>'
     '<script defer src="{{REL}}analytics-events.js"></script>'
+    '<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon=\'{"token":"ef67b229fdf74100a78eb2c2ddf259d4"}\'></script>'
     '<!-- /sq-analytics -->'
 )
 
-# 官网已改用 Umami；移除两站共享 token 的 Cloudflare beacon，让该 token 仅由海图使用。
+# 先清理旧版游离在 sq-analytics 外的重复 CF beacon，再由 ANALYTICS_BLOCK 统一注入，防止重跑丢失或重复挂载。
 CF_BEACON_RE = re.compile(
     r"[ \t]*(?:<!--\s*Cloudflare Web Analytics\s*-->\s*)?"
     r"<script[^>]*cloudflareinsights[^>]*>\s*</script>"
@@ -112,16 +113,16 @@ def process(path: Path, parts: dict, check: bool):
     sub(OLD_SITE_CSS_RE, "", "移除旧 site.css")
     sub(OLD_PAGEFIND_CSS_RE, "", "移除预加载的 Pagefind 样式")
     sub(OLD_SEARCH_MODAL_RE, "", "移除旧搜索弹窗")
-    sub(CF_BEACON_RE, "", "移除 CF beacon")
-
+    # Remove any standalone CF beacons outside ANALYTICS_BLOCK before refreshing ANALYTICS_BLOCK
     if "</head>" not in out:
         notes.append("⚠ 无 </head>")
     else:
-        # 分析脚本：存在则刷新，否则注入
+        # 分析脚本：存在则刷新，否则注入（已含 Cloudflare Web Analytics 独立探针）
         analytics_html = ANALYTICS_BLOCK.replace("{{REL}}", rel_prefix)
         if ANALYTICS_RE.search(out):
             sub(ANALYTICS_RE, lambda _m: analytics_html, "刷新分析脚本")
         else:
+            sub(CF_BEACON_RE, "", "整理游离 CF beacon")
             out = before_head_end(out, analytics_html)
             notes.append("注入分析脚本")
         # 2026 共用资源：始终放在 </head> 前（内联样式之后）
