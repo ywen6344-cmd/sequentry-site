@@ -106,6 +106,7 @@ body.sq-motion-ready main .doors.is-in .door:nth-child(2){transition-delay:var(-
 body.sq-motion-ready main .doors.is-in .door:nth-child(3){transition-delay:calc(var(--sq-dur-stagger) * 2)}
 main .eco-head{display:flex;align-items:center;gap:10px;min-height:28px;margin-bottom:8px}
 main .eco-head img{width:24px;height:24px;flex:none;object-fit:contain}
+main .eco-head img.eco-wordmark{width:auto;height:21px;transform:translateY(-1px)}
 main .eco-atlas-tag{color:var(--sq-atlas-signal)}
 main .door h3{margin:8px 0 14px;font-size:clamp(20px,1.75vw,26px);line-height:1.42;color:var(--ink)}
 main .door>p{margin:0 0 22px;max-width:26em;font-size:15px;line-height:1.88;flex:1}
